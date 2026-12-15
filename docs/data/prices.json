@@ -1,9 +1,9 @@
 {
- "collected_at": "2026-12-15T10:50:54+00:00",
+ "collected_at": "2026-12-15T12:35:36+00:00",
  "rate": {
   "usd_try": 51.2574,
   "source": "Truncgil Finans",
-  "at": "2026-12-15T10:58:10+00:00"
+  "at": "2026-12-15T12:39:34+00:00"
  },
  "models": [
   {
@@ -21,7 +21,7 @@
      "price_try": 37751.4,
      "status": "pre_order",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -33,7 +33,7 @@
      "price_try": 37999.3,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -45,7 +45,7 @@
      "price_try": 43648.5,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -54,10 +54,10 @@
      "seller": "",
      "title": "Bambu Lab X2D 3D Yazıcı",
      "url": "https://www.filamentmarketim.com/bambu-lab-x2d-3d-yazici",
-     "price_try": 43652.25,
+     "price_try": 43673.44,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -69,7 +69,7 @@
      "price_try": 45288.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     }
    ]
@@ -89,7 +89,7 @@
      "price_try": 50601.12,
      "status": "pre_order",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -101,7 +101,7 @@
      "price_try": 53179.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -113,7 +113,7 @@
      "price_try": 55021.56,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -125,7 +125,7 @@
      "price_try": 55548.51,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -137,7 +137,7 @@
      "price_try": 59715.65,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -149,7 +149,7 @@
      "price_try": 50972.46,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -158,10 +158,10 @@
      "seller": "",
      "title": "BAMBU LAB X2D Combo 3D Yazıcı",
      "url": "https://www.filamentmarketim.com/bambu-lab-x2d-combo-3d-yazici",
-     "price_try": 52487.37,
+     "price_try": 52512.84,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -173,7 +173,7 @@
      "price_try": 52938.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -185,7 +185,7 @@
      "price_try": 54099.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -197,7 +197,7 @@
      "price_try": 57361.83,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     }
    ]
@@ -217,7 +217,7 @@
      "price_try": 21889.13,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -229,7 +229,7 @@
      "price_try": 22863.59,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -238,10 +238,10 @@
      "seller": "",
      "title": "Bambu Lab A2L 3D Yazıcı",
      "url": "https://www.filamentmarketim.com/bambu-lab-a2l-3d-yazici",
-     "price_try": 23703.97,
+     "price_try": 23715.48,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -253,7 +253,7 @@
      "price_try": 24591.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -265,7 +265,7 @@
      "price_try": 24599.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -277,7 +277,7 @@
      "price_try": 24641.19,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -289,7 +289,7 @@
      "price_try": 24648.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -301,7 +301,7 @@
      "price_try": 25704.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -313,7 +313,7 @@
      "price_try": 26500.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -325,7 +325,7 @@
      "price_try": 23085.61,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -337,8 +337,8 @@
      "price_try": 24449.99,
      "status": "out_of_stock",
      "note": "Store page mentions pre-order, but it cannot be ordered now.",
-     "checked_at": "2026-12-15T09:04:23+00:00",
-     "stale": true
+     "checked_at": "2026-12-15T12:35:36+00:00",
+     "stale": false
     },
     {
      "store": "Porima 3D",
@@ -349,7 +349,7 @@
      "price_try": 25089.47,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     }
    ]
@@ -369,7 +369,7 @@
      "price_try": 27602.49,
      "status": "pre_order",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -381,7 +381,7 @@
      "price_try": 29332.74,
      "status": "pre_order",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -393,7 +393,7 @@
      "price_try": 29617.28,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -405,7 +405,7 @@
      "price_try": 30888.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -417,7 +417,7 @@
      "price_try": 31251.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -429,7 +429,7 @@
      "price_try": 31658.91,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -441,8 +441,8 @@
      "price_try": 32639.99,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-15T09:04:23+00:00",
-     "stale": true
+     "checked_at": "2026-12-15T12:35:36+00:00",
+     "stale": false
     },
     {
      "store": "Makerpazar",
@@ -453,7 +453,7 @@
      "price_try": 30941.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -462,10 +462,10 @@
      "seller": "",
      "title": "Bambu Lab A2L Combo 3D Yazıcı",
      "url": "https://www.filamentmarketim.com/bambu-lab-a2l-combo",
-     "price_try": 31810.53,
+     "price_try": 31825.96,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -477,7 +477,7 @@
      "price_try": 32189.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -489,7 +489,7 @@
      "price_try": 33048.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -501,7 +501,7 @@
      "price_try": 35371.38,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     }
    ]
@@ -521,8 +521,8 @@
      "price_try": 25000.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T09:04:23+00:00",
-     "stale": true
+     "checked_at": "2026-12-15T12:35:36+00:00",
+     "stale": false
     },
     {
      "store": "3D Tekno Market",
@@ -533,7 +533,7 @@
      "price_try": 26075.96,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -545,7 +545,7 @@
      "price_try": 26830.97,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -557,7 +557,7 @@
      "price_try": 28422.67,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -569,7 +569,7 @@
      "price_try": 28581.5,
      "status": "out_of_stock",
      "note": "Store page mentions pre-order, but it cannot be ordered now.",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -578,10 +578,10 @@
      "seller": "",
      "title": "Bambu Lab P1P 3D Yazıcı",
      "url": "https://www.filamentmarketim.com/bambu-lab-p1p-3d-yazici",
-     "price_try": 30784.38,
+     "price_try": 30799.32,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -593,7 +593,7 @@
      "price_try": 34426.5,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -605,7 +605,7 @@
      "price_try": 35903.71,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     }
    ]
@@ -625,7 +625,7 @@
      "price_try": 20795.45,
      "status": "pre_order",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -637,7 +637,7 @@
      "price_try": 22863.59,
      "status": "pre_order",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -646,10 +646,10 @@
      "seller": "",
      "title": "Bambu Lab P1S 3D Yazıcı",
      "url": "https://www.filamentmarketim.com/bambu-lab-p1s-3d-yazici",
-     "price_try": 24627.5,
+     "price_try": 23612.81,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -661,7 +661,7 @@
      "price_try": 25144.5,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -673,7 +673,7 @@
      "price_try": 25240.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -685,7 +685,7 @@
      "price_try": 26010.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -697,7 +697,7 @@
      "price_try": 26273.32,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -709,7 +709,7 @@
      "price_try": 23085.61,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -721,7 +721,7 @@
      "price_try": 23712.03,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -733,8 +733,8 @@
      "price_try": 25999.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T09:04:23+00:00",
-     "stale": true
+     "checked_at": "2026-12-15T12:35:36+00:00",
+     "stale": false
     },
     {
      "store": "Robotistan",
@@ -745,7 +745,7 @@
      "price_try": 27788.68,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -757,7 +757,7 @@
      "price_try": 32760.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     }
    ]
@@ -774,10 +774,10 @@
      "seller": "",
      "title": "Bambu Lab P1S Combo AMS 2 Pro 3D Yazıcı",
      "url": "https://www.filamentmarketim.com/bambu-lab-p1s-combo-ams-2-pro",
-     "price_try": 38993.55,
+     "price_try": 39012.47,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -789,7 +789,7 @@
      "price_try": 40672.45,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -801,7 +801,7 @@
      "price_try": 42553.71,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -813,7 +813,7 @@
      "price_try": 46230.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     }
    ]
@@ -833,7 +833,7 @@
      "price_try": 30750.64,
      "status": "pre_order",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -845,7 +845,7 @@
      "price_try": 31049.03,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -857,7 +857,7 @@
      "price_try": 33000.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -869,7 +869,7 @@
      "price_try": 33632.95,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -881,7 +881,7 @@
      "price_try": 35496.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -893,7 +893,7 @@
      "price_try": 32252.44,
      "status": "out_of_stock",
      "note": "Store page mentions pre-order, but it cannot be ordered now.",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -905,7 +905,7 @@
      "price_try": 33043.67,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -914,10 +914,10 @@
      "seller": "",
      "title": "Bambu Lab P1S Combo 3D Yazıcı",
      "url": "https://www.filamentmarketim.com/bambu-lab-p1s-combo-3d-yazici",
-     "price_try": 33349.74,
+     "price_try": 33365.93,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -929,8 +929,8 @@
      "price_try": 34999.99,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T09:04:23+00:00",
-     "stale": true
+     "checked_at": "2026-12-15T12:35:36+00:00",
+     "stale": false
     },
     {
      "store": "Porima 3D",
@@ -941,7 +941,7 @@
      "price_try": 35177.53,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -953,7 +953,7 @@
      "price_try": 37894.9,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -965,7 +965,7 @@
      "price_try": 38188.8,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     }
    ]
@@ -985,7 +985,7 @@
      "price_try": 29332.74,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -997,7 +997,7 @@
      "price_try": 32079.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -1009,7 +1009,7 @@
      "price_try": 32398.5,
      "status": "pre_order",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -1021,7 +1021,7 @@
      "price_try": 29617.28,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -1030,10 +1030,10 @@
      "seller": "",
      "title": "Bambu Lab P2S 3D Yazıcı",
      "url": "https://www.filamentmarketim.com/bambu-lab-p2s",
-     "price_try": 30425.23,
+     "price_try": 30439.99,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -1045,7 +1045,7 @@
      "price_try": 31573.1,
      "status": "out_of_stock",
      "note": "Store page mentions pre-order, but it cannot be ordered now.",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -1057,7 +1057,7 @@
      "price_try": 32122.26,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -1069,7 +1069,7 @@
      "price_try": 33707.3,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -1081,7 +1081,7 @@
      "price_try": 33999.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -1093,7 +1093,7 @@
      "price_try": 38092.6,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -1105,7 +1105,7 @@
      "price_try": 38556.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     }
    ]
@@ -1125,7 +1125,7 @@
      "price_try": 39169.4,
      "status": "pre_order",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -1137,7 +1137,7 @@
      "price_try": 39549.64,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -1146,10 +1146,10 @@
      "seller": "",
      "title": "Bambu Lab P2S Combo 3D Yazıcı",
      "url": "https://www.filamentmarketim.com/bambu-lab-p2s-combo",
-     "price_try": 42328.52,
+     "price_try": 42349.07,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -1161,7 +1161,7 @@
      "price_try": 42857.24,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -1173,7 +1173,7 @@
      "price_try": 43800.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -1185,7 +1185,7 @@
      "price_try": 41843.24,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -1197,7 +1197,7 @@
      "price_try": 42162.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -1209,7 +1209,7 @@
      "price_try": 42992.77,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -1221,7 +1221,7 @@
      "price_try": 44520.49,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -1233,7 +1233,7 @@
      "price_try": 44676.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -1245,7 +1245,7 @@
      "price_try": 46095.99,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -1257,7 +1257,7 @@
      "price_try": 48872.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -1269,7 +1269,7 @@
      "price_try": 49920.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     }
    ]
@@ -1289,7 +1289,7 @@
      "price_try": 211893.02,
      "status": "pre_order",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -1301,7 +1301,7 @@
      "price_try": 185969.54,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     }
    ]
@@ -1321,7 +1321,7 @@
      "price_try": 205434.31,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -1333,7 +1333,7 @@
      "price_try": 205722.12,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -1345,7 +1345,7 @@
      "price_try": 215782.49,
      "status": "out_of_stock",
      "note": "Store page mentions pre-order, but it cannot be ordered now.",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -1357,7 +1357,7 @@
      "price_try": 223380.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -1369,7 +1369,7 @@
      "price_try": 228878.8,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     }
    ]
@@ -1389,7 +1389,7 @@
      "price_try": 94497.76,
      "status": "pre_order",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -1401,7 +1401,7 @@
      "price_try": 90245.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -1410,10 +1410,10 @@
      "seller": "",
      "title": "Bambu Lab H2D 3D Yazıcı",
      "url": "https://www.filamentmarketim.com/bambu-lab-h2d-3d-yazici",
-     "price_try": 93994.97,
+     "price_try": 94040.59,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -1425,7 +1425,7 @@
      "price_try": 95728.37,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -1437,7 +1437,7 @@
      "price_try": 96519.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -1449,7 +1449,7 @@
      "price_try": 97288.48,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -1461,7 +1461,7 @@
      "price_try": 104187.13,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -1473,7 +1473,7 @@
      "price_try": 109379.48,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     }
    ]
@@ -1493,7 +1493,7 @@
      "price_try": 107149.67,
      "status": "pre_order",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -1505,7 +1505,7 @@
      "price_try": 109197.9,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -1517,7 +1517,7 @@
      "price_try": 109479.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -1526,10 +1526,10 @@
      "seller": "",
      "title": "Bambu Lab H2D Ams Combo 3D Yazıcı",
      "url": "https://www.filamentmarketim.com/bambu-lab-h2d-combo",
-     "price_try": 111285.53,
+     "price_try": 111339.54,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -1541,7 +1541,7 @@
      "price_try": 113731.5,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -1553,7 +1553,7 @@
      "price_try": 118690.97,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -1565,7 +1565,7 @@
      "price_try": 109863.18,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -1577,7 +1577,7 @@
      "price_try": 111126.13,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -1589,7 +1589,7 @@
      "price_try": 114444.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -1601,7 +1601,7 @@
      "price_try": 115563.99,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -1613,7 +1613,7 @@
      "price_try": 118560.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     }
    ]
@@ -1633,7 +1633,7 @@
      "price_try": 108138.37,
      "status": "pre_order",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     }
    ]
@@ -1653,7 +1653,7 @@
      "price_try": 115084.14,
      "status": "pre_order",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -1665,7 +1665,7 @@
      "price_try": 184080.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     }
    ]
@@ -1685,7 +1685,7 @@
      "price_try": 129137.88,
      "status": "pre_order",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -1697,7 +1697,7 @@
      "price_try": 132909.44,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -1709,7 +1709,7 @@
      "price_try": 133930.36,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -1718,10 +1718,10 @@
      "seller": "",
      "title": "Bambu Lab H2D Laser Full Combo 10W 3D Yazıcı",
      "url": "https://www.filamentmarketim.com/bambu-lab-h2d-laser-full-combo-10w-3d-yazici",
-     "price_try": 134065.97,
+     "price_try": 134131.04,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -1733,7 +1733,7 @@
      "price_try": 134640.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -1745,7 +1745,7 @@
      "price_try": 142379.25,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -1757,7 +1757,7 @@
      "price_try": 129056.15,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -1769,7 +1769,7 @@
      "price_try": 146160.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -1781,7 +1781,7 @@
      "price_try": 158206.45,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     }
    ]
@@ -1801,7 +1801,7 @@
      "price_try": 151300.29,
      "status": "pre_order",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -1813,7 +1813,7 @@
      "price_try": 148910.94,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -1822,10 +1822,10 @@
      "seller": "",
      "title": "Bambu Lab H2D Laser Full Combo 40W 3D Yazıcı",
      "url": "https://www.filamentmarketim.com/bambu-lab-h2d-laser-full-combo-40w-3d-yazici",
-     "price_try": 150586.93,
+     "price_try": 150660.01,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -1837,7 +1837,7 @@
      "price_try": 156907.24,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -1849,7 +1849,7 @@
      "price_try": 166814.67,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -1861,7 +1861,7 @@
      "price_try": 171360.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -1873,7 +1873,7 @@
      "price_try": 174319.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -1885,7 +1885,7 @@
      "price_try": 197777.61,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -1897,7 +1897,7 @@
      "price_try": 212093.99,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     }
    ]
@@ -1917,7 +1917,7 @@
      "price_try": 67172.67,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -1926,10 +1926,10 @@
      "seller": "",
      "title": "Bambu Lab H2S 3D Yazıcı",
      "url": "https://www.filamentmarketim.com/bambu-lab-h2s-3d-yazici",
-     "price_try": 70034.46,
+     "price_try": 70068.45,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -1941,7 +1941,7 @@
      "price_try": 71466.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -1953,7 +1953,7 @@
      "price_try": 74060.53,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -1965,7 +1965,7 @@
      "price_try": 69665.79,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -1977,7 +1977,7 @@
      "price_try": 70153.6,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -1989,7 +1989,7 @@
      "price_try": 78548.23,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     }
    ]
@@ -2009,7 +2009,7 @@
      "price_try": 76832.14,
      "status": "pre_order",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -2021,7 +2021,7 @@
      "price_try": 84711.11,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -2033,7 +2033,7 @@
      "price_try": 89881.1,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -2045,7 +2045,7 @@
      "price_try": 78588.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -2057,7 +2057,7 @@
      "price_try": 79687.38,
      "status": "out_of_stock",
      "note": "Store page mentions pre-order, but it cannot be ordered now.",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -2066,10 +2066,10 @@
      "seller": "",
      "title": "Bambu Lab H2S Combo 3D Yazıcı",
      "url": "https://www.filamentmarketim.com/bambu-lab-h2s-combo-3d-yazici",
-     "price_try": 79782.85,
+     "price_try": 79821.57,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -2081,7 +2081,7 @@
      "price_try": 82926.85,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -2093,7 +2093,7 @@
      "price_try": 83232.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -2105,8 +2105,8 @@
      "price_try": 84159.99,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T09:04:23+00:00",
-     "stale": true
+     "checked_at": "2026-12-15T12:35:36+00:00",
+     "stale": false
     },
     {
      "store": "Makerpazar",
@@ -2117,7 +2117,7 @@
      "price_try": 90944.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -2129,7 +2129,7 @@
      "price_try": 93600.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     }
    ]
@@ -2149,7 +2149,7 @@
      "price_try": 104206.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -2161,7 +2161,7 @@
      "price_try": 105264.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -2173,7 +2173,7 @@
      "price_try": 105979.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -2185,7 +2185,19 @@
      "price_try": 108734.62,
      "status": "pre_order",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
+     "stale": false
+    },
+    {
+     "store": "3DCim",
+     "store_id": "3dcim",
+     "seller": "",
+     "title": "BambuLab H2S Full Combo - 10W Laser",
+     "url": "https://3dcim.com/bambulab-h2s-full-combo-10w-laser-2336",
+     "price_try": 112771.14,
+     "status": "in_stock",
+     "note": "",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -2197,7 +2209,7 @@
      "price_try": 120447.57,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -2209,19 +2221,7 @@
      "price_try": 102460.5,
      "status": "out_of_stock",
      "note": "Store page mentions pre-order, but it cannot be ordered now.",
-     "checked_at": "2026-12-15T10:50:54+00:00",
-     "stale": false
-    },
-    {
-     "store": "3DCim",
-     "store_id": "3dcim",
-     "seller": "",
-     "title": "BambuLab H2S Full Combo - 10W Laser",
-     "url": "https://3dcim.com/bambulab-h2s-full-combo-10w-laser-2336",
-     "price_try": 104191.03,
-     "status": "out_of_stock",
-     "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -2233,7 +2233,7 @@
      "price_try": 108473.35,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -2242,10 +2242,10 @@
      "seller": "",
      "title": "Bambu Lab H2S Full Combo - 10W Laser 3D Yazıcı",
      "url": "https://www.filamentmarketim.com/bambulab-h2s-full-combo-10w-laser-3d-yazici",
-     "price_try": 112876.06,
+     "price_try": 112930.84,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     }
    ]
@@ -2265,7 +2265,7 @@
      "price_try": 116908.46,
      "status": "pre_order",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -2277,7 +2277,7 @@
      "price_try": 115773.03,
      "status": "out_of_stock",
      "note": "Store page mentions pre-order, but it cannot be ordered now.",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -2289,7 +2289,7 @@
      "price_try": 116703.08,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -2298,10 +2298,10 @@
      "seller": "",
      "title": "Bambu Lab H2C AMS Combo 3D Yazıcı",
      "url": "https://www.filamentmarketim.com/bambu-lab-h2c-ams-combo",
-     "price_try": 118006.79,
+     "price_try": 118064.06,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -2313,7 +2313,7 @@
      "price_try": 120493.5,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -2325,7 +2325,7 @@
      "price_try": 122400.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -2337,7 +2337,7 @@
      "price_try": 131902.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -2349,7 +2349,7 @@
      "price_try": 131921.47,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -2361,7 +2361,7 @@
      "price_try": 132288.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -2373,7 +2373,7 @@
      "price_try": 132550.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -2385,7 +2385,7 @@
      "price_try": 134100.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -2397,7 +2397,7 @@
      "price_try": 140921.45,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     }
    ]
@@ -2417,7 +2417,7 @@
      "price_try": 156957.1,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -2429,7 +2429,7 @@
      "price_try": 168300.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -2441,7 +2441,7 @@
      "price_try": 176301.33,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -2450,10 +2450,10 @@
      "seller": "",
      "title": "Bambu Lab H2C Full Combo 3D Yazıcı - 10W",
      "url": "https://www.filamentmarketim.com/bambu-lab-h2c-full-combo-10w",
-     "price_try": 141095.07,
+     "price_try": 141163.55,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -2465,7 +2465,7 @@
      "price_try": 146125.72,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -2477,7 +2477,7 @@
      "price_try": 156389.58,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -2489,7 +2489,7 @@
      "price_try": 175208.99,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     }
    ]
@@ -2509,7 +2509,7 @@
      "price_try": 181582.82,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -2521,7 +2521,7 @@
      "price_try": 203961.53,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -2533,7 +2533,7 @@
      "price_try": 170122.94,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -2545,7 +2545,7 @@
      "price_try": 180943.34,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -2554,10 +2554,10 @@
      "seller": "",
      "title": "Bambu Lab H2C Laser Full Combo 3D Yazıcı - 40W",
      "url": "https://www.filamentmarketim.com/bambulab-h2c-laser-full-combo-40w",
-     "price_try": 193941.59,
+     "price_try": 194035.72,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -2569,7 +2569,7 @@
      "price_try": 195840.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -2581,7 +2581,7 @@
      "price_try": 202565.99,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     }
    ]
@@ -2601,7 +2601,7 @@
      "price_try": 69160.5,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -2613,7 +2613,7 @@
      "price_try": 78119.89,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -2625,7 +2625,7 @@
      "price_try": 61473.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -2637,7 +2637,7 @@
      "price_try": 70744.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -2649,7 +2649,7 @@
      "price_try": 76553.34,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -2658,10 +2658,10 @@
      "seller": "",
      "title": "Creality K2 Plus 3D Yazıcı",
      "url": "https://www.filamentmarketim.com/creality-k2-plus-3d-yazici",
-     "price_try": 76960.95,
+     "price_try": 76998.3,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -2673,7 +2673,7 @@
      "price_try": 77724.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -2685,7 +2685,7 @@
      "price_try": 79407.28,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     }
    ]
@@ -2705,7 +2705,7 @@
      "price_try": 74799.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -2717,7 +2717,7 @@
      "price_try": 75639.83,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -2729,7 +2729,7 @@
      "price_try": 76846.5,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -2741,7 +2741,7 @@
      "price_try": 77555.32,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -2753,7 +2753,7 @@
      "price_try": 85680.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -2762,10 +2762,10 @@
      "seller": "",
      "title": "Creality K2 Plus Combo 3D Yazıcı",
      "url": "https://www.filamentmarketim.com/creality-k2-plus-combo-3d-yazici",
-     "price_try": 89223.39,
+     "price_try": 89266.7,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -2777,7 +2777,7 @@
      "price_try": 71200.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -2789,7 +2789,7 @@
      "price_try": 81120.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -2801,7 +2801,7 @@
      "price_try": 89079.59,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     }
    ]
@@ -2821,7 +2821,7 @@
      "price_try": 49614.38,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -2833,7 +2833,7 @@
      "price_try": 47178.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -2845,7 +2845,7 @@
      "price_try": 50718.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -2854,10 +2854,10 @@
      "seller": "",
      "title": "Creality Ender 5 Max 3D Yazıcı",
      "url": "https://www.filamentmarketim.com/creality-ender-5-max-3d-yazici",
-     "price_try": 50794.23,
+     "price_try": 50818.88,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -2869,7 +2869,7 @@
      "price_try": 51479.01,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -2881,7 +2881,7 @@
      "price_try": 51751.62,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     }
    ]
@@ -2893,6 +2893,18 @@
    "name": "Elegoo Centauri Carbon 2 Combo",
    "offers": [
     {
+     "store": "Robolink Market",
+     "store_id": "robolinkmarket",
+     "seller": "",
+     "title": "ELEGOO Centauri Carbon 2 Combo 3D Yazıcı",
+     "url": "https://www.robolinkmarket.com/elegoo-centauri-carbon-2-combo-3d-yazici",
+     "price_try": 23542.5,
+     "status": "in_stock",
+     "note": "",
+     "checked_at": "2026-12-15T12:35:36+00:00",
+     "stale": false
+    },
+    {
      "store": "Robo90",
      "store_id": "robo90",
      "seller": "",
@@ -2901,7 +2913,7 @@
      "price_try": 23562.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -2913,7 +2925,7 @@
      "price_try": 24251.05,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -2925,7 +2937,7 @@
      "price_try": 24590.64,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -2937,7 +2949,7 @@
      "price_try": 29161.1,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -2949,7 +2961,7 @@
      "price_try": 29951.42,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -2961,19 +2973,7 @@
      "price_try": 21050.66,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
-     "stale": false
-    },
-    {
-     "store": "Robolink Market",
-     "store_id": "robolinkmarket",
-     "seller": "",
-     "title": "ELEGOO Centauri Carbon 2 Combo 3D Yazıcı",
-     "url": "https://www.robolinkmarket.com/elegoo-centauri-carbon-2-combo-3d-yazici",
-     "price_try": 23542.5,
-     "status": "out_of_stock",
-     "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -2982,10 +2982,10 @@
      "seller": "",
      "title": "Elegoo Centauri Carbon 2 Combo 3D Yazıcı",
      "url": "https://www.filamentmarketim.com/elegoo-centauri-carbon-2-combo",
-     "price_try": 24627.5,
+     "price_try": 24639.46,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -2997,7 +2997,7 @@
      "price_try": 27499.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -3009,7 +3009,7 @@
      "price_try": 28554.65,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     }
    ]
@@ -3029,8 +3029,8 @@
      "price_try": 26789.05,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-15T09:04:23+00:00",
-     "stale": true
+     "checked_at": "2026-12-15T12:35:36+00:00",
+     "stale": false
     }
    ]
   },
@@ -3049,7 +3049,7 @@
      "price_try": 28295.22,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -3061,7 +3061,7 @@
      "price_try": 28391.45,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -3073,7 +3073,7 @@
      "price_try": 28565.85,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -3085,7 +3085,7 @@
      "price_try": 28899.99,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -3097,7 +3097,7 @@
      "price_try": 29376.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -3109,7 +3109,7 @@
      "price_try": 29444.22,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -3121,7 +3121,7 @@
      "price_try": 24527.56,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -3133,7 +3133,7 @@
      "price_try": 27440.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -3142,10 +3142,10 @@
      "seller": "",
      "title": "Elegoo Saturn 4 Ultra 16K Yazıcı",
      "url": "https://www.filamentmarketim.com/elegoo-saturn-4-ultra-16k-yazici",
-     "price_try": 27705.94,
+     "price_try": 27719.39,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -3157,7 +3157,7 @@
      "price_try": 27766.5,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -3169,7 +3169,7 @@
      "price_try": 28080.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     }
    ]
@@ -3189,7 +3189,7 @@
      "price_try": 35000.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -3201,7 +3201,7 @@
      "price_try": 35802.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -3213,7 +3213,7 @@
      "price_try": 36390.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -3225,7 +3225,7 @@
      "price_try": 36885.96,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -3237,7 +3237,7 @@
      "price_try": 35656.5,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -3246,10 +3246,10 @@
      "seller": "",
      "title": "Elegoo Saturn 4 Ultra 16K & Mercury Bundle",
      "url": "https://www.filamentmarketim.com/elegoo-saturn-4-ultra-16k-mercury-bundle",
-     "price_try": 36941.26,
+     "price_try": 36959.18,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     },
     {
@@ -3261,7 +3261,7 @@
      "price_try": 45258.46,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     }
    ]
@@ -3281,7 +3281,7 @@
      "price_try": 43949.99,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-15T10:50:54+00:00",
+     "checked_at": "2026-12-15T12:35:36+00:00",
      "stale": false
     }
    ]
@@ -3334,6 +3334,10 @@
     "offers": 26
    },
    {
+    "name": "Filameon",
+    "offers": 0
+   },
+   {
     "name": "Gaming.gen.tr",
     "offers": 0
    },
@@ -3343,7 +3347,7 @@
    },
    {
     "name": "Matersan",
-    "offers": 13
+    "offers": 20
    },
    {
     "name": "MetatechTR (Bambu Lab distributor)",
@@ -3398,10 +3402,6 @@
    {
     "name": "Amazon.com.tr",
     "reason": "automated search returned none of these printers"
-   },
-   {
-    "name": "Filameon",
-    "reason": "refuses automated reading (product list (sitemap) could not be read)"
    },
    {
     "name": "Hepsiburada",
