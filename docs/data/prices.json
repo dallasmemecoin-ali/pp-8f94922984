@@ -1,9 +1,9 @@
 {
- "collected_at": "2026-12-16T22:39:40+00:00",
+ "collected_at": "2026-12-16T23:37:18+00:00",
  "rate": {
-  "usd_try": 51.3061,
+  "usd_try": 51.3048,
   "source": "Truncgil Finans",
-  "at": "2026-12-16T22:41:01+00:00"
+  "at": "2026-12-16T23:38:58+00:00"
  },
  "models": [
   {
@@ -21,7 +21,7 @@
      "price_try": 37636.21,
      "status": "pre_order",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -33,7 +33,7 @@
      "price_try": 38036.39,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -42,10 +42,10 @@
      "seller": "",
      "title": "BambuLab X2D 3D Yazıcı",
      "url": "https://www.robolinkmarket.com/bambulab-x2d-3d-yazici",
-     "price_try": 43669.5,
+     "price_try": 43690.5,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -57,7 +57,7 @@
      "price_try": 43694.96,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -69,7 +69,7 @@
      "price_try": 45288.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     }
    ]
@@ -89,7 +89,7 @@
      "price_try": 50446.72,
      "status": "pre_order",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -98,10 +98,10 @@
      "seller": "",
      "title": "Bambu Lab X2D Combo 3D Yazıcı",
      "url": "https://www.robolinkmarket.com/bambu-lab-x2d-combo-3d-yazici",
-     "price_try": 54126.0,
+     "price_try": 54151.5,
      "status": "pre_order",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -113,7 +113,7 @@
      "price_try": 55075.26,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -125,7 +125,7 @@
      "price_try": 55424.43,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -137,7 +137,7 @@
      "price_try": 59773.88,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -149,7 +149,7 @@
      "price_try": 50972.46,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -161,7 +161,7 @@
      "price_try": 52538.72,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -173,7 +173,7 @@
      "price_try": 52938.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -185,7 +185,7 @@
      "price_try": 53179.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -197,7 +197,7 @@
      "price_try": 57417.92,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     }
    ]
@@ -217,7 +217,7 @@
      "price_try": 21889.13,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -229,7 +229,7 @@
      "price_try": 22793.82,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -241,7 +241,7 @@
      "price_try": 23727.17,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -253,7 +253,7 @@
      "price_try": 24599.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -262,10 +262,10 @@
      "seller": "",
      "title": "Bambu Lab A2L 3D Yazıcı",
      "url": "https://www.robolinkmarket.com/bambu-lab-a2l-3d-yazici",
-     "price_try": 24603.0,
+     "price_try": 24615.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -277,7 +277,7 @@
      "price_try": 24648.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -289,7 +289,7 @@
      "price_try": 24665.24,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -301,7 +301,7 @@
      "price_try": 25704.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -313,7 +313,7 @@
      "price_try": 26500.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -325,7 +325,7 @@
      "price_try": 23034.04,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -337,7 +337,7 @@
      "price_try": 24449.99,
      "status": "out_of_stock",
      "note": "Store page mentions pre-order, but it cannot be ordered now.",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -349,7 +349,7 @@
      "price_try": 25114.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     }
    ]
@@ -369,7 +369,7 @@
      "price_try": 27602.49,
      "status": "pre_order",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -381,7 +381,7 @@
      "price_try": 29243.23,
      "status": "pre_order",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -393,7 +393,7 @@
      "price_try": 29551.12,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -405,7 +405,7 @@
      "price_try": 30888.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -414,10 +414,10 @@
      "seller": "",
      "title": "Bambu Lab A2L Combo 3D Yazıcı",
      "url": "https://www.robolinkmarket.com/bambu-lab-a2l-combo-3d-yazici",
-     "price_try": 31266.0,
+     "price_try": 31281.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -429,7 +429,7 @@
      "price_try": 31689.8,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -441,7 +441,7 @@
      "price_try": 32639.99,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -453,7 +453,7 @@
      "price_try": 30941.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -465,7 +465,7 @@
      "price_try": 31841.65,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -477,7 +477,7 @@
      "price_try": 32220.48,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -489,7 +489,7 @@
      "price_try": 33048.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -501,7 +501,7 @@
      "price_try": 35405.87,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     }
    ]
@@ -521,7 +521,7 @@
      "price_try": 25000.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -533,7 +533,7 @@
      "price_try": 25996.39,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -545,7 +545,7 @@
      "price_try": 26749.1,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -557,7 +557,7 @@
      "price_try": 28450.46,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -569,7 +569,7 @@
      "price_try": 28609.39,
      "status": "out_of_stock",
      "note": "Store page mentions pre-order, but it cannot be ordered now.",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -581,7 +581,7 @@
      "price_try": 30814.5,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -590,10 +590,10 @@
      "seller": "",
      "title": "Bambu Lab P1P 3D Yazıcı",
      "url": "https://www.robolinkmarket.com/bambu-lab-p1p-3d-yazici",
-     "price_try": 34443.0,
+     "price_try": 34461.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -605,7 +605,7 @@
      "price_try": 35903.71,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     }
    ]
@@ -625,7 +625,7 @@
      "price_try": 20795.45,
      "status": "pre_order",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -637,7 +637,7 @@
      "price_try": 22793.82,
      "status": "pre_order",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -649,7 +649,7 @@
      "price_try": 23624.45,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -661,7 +661,7 @@
      "price_try": 23735.18,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -670,10 +670,10 @@
      "seller": "",
      "title": "Bambu Lab P1S 3D Yazıcı",
      "url": "https://www.robolinkmarket.com/bambu-lab-p1s-3d-yazici",
-     "price_try": 25156.5,
+     "price_try": 25168.5,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -685,7 +685,7 @@
      "price_try": 25240.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -697,7 +697,7 @@
      "price_try": 26010.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -709,7 +709,7 @@
      "price_try": 26299.01,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -721,7 +721,7 @@
      "price_try": 23015.16,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -733,7 +733,7 @@
      "price_try": 25999.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -745,7 +745,7 @@
      "price_try": 27815.78,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -757,7 +757,7 @@
      "price_try": 32760.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     }
    ]
@@ -777,7 +777,7 @@
      "price_try": 39031.7,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -789,7 +789,7 @@
      "price_try": 40712.15,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -801,7 +801,7 @@
      "price_try": 42595.32,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -810,10 +810,10 @@
      "seller": "",
      "title": "Bambu Lab P1S AMS 2 Pro 3D Yazıcı",
      "url": "https://www.robolinkmarket.com/bambu-lab-p1s-ams-2-pro-3d-yazici",
-     "price_try": 46252.5,
+     "price_try": 46275.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     }
    ]
@@ -833,7 +833,7 @@
      "price_try": 30656.8,
      "status": "pre_order",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -845,7 +845,7 @@
      "price_try": 30954.29,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -854,10 +854,10 @@
      "seller": "",
      "title": "Bambu Lab P1S Combo 3D Yazıcı",
      "url": "https://www.robolinkmarket.com/bambu-lab-p1s-combo-3d-yazici",
-     "price_try": 33018.0,
+     "price_try": 32991.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -869,7 +869,7 @@
      "price_try": 33665.75,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -881,7 +881,7 @@
      "price_try": 34279.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -893,7 +893,7 @@
      "price_try": 35496.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -905,7 +905,7 @@
      "price_try": 32252.44,
      "status": "out_of_stock",
      "note": "Store page mentions pre-order, but it cannot be ordered now.",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -917,7 +917,7 @@
      "price_try": 33075.92,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -929,7 +929,7 @@
      "price_try": 33382.38,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -941,7 +941,7 @@
      "price_try": 34999.99,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -953,7 +953,7 @@
      "price_try": 35211.92,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -965,7 +965,7 @@
      "price_try": 38188.8,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     }
    ]
@@ -985,7 +985,7 @@
      "price_try": 29243.23,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -994,10 +994,10 @@
      "seller": "",
      "title": "Bambu Lab P2S 3D Yazıcı",
      "url": "https://www.robolinkmarket.com/bambu-lab-p2s-3d-yazici",
-     "price_try": 32413.5,
+     "price_try": 32430.0,
      "status": "pre_order",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -1009,7 +1009,7 @@
      "price_try": 29551.12,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -1021,7 +1021,7 @@
      "price_try": 30455.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -1033,7 +1033,7 @@
      "price_try": 31573.1,
      "status": "out_of_stock",
      "note": "Store page mentions pre-order, but it cannot be ordered now.",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -1045,7 +1045,7 @@
      "price_try": 32079.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -1057,7 +1057,7 @@
      "price_try": 32153.61,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -1069,7 +1069,7 @@
      "price_try": 33740.26,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -1081,8 +1081,8 @@
      "price_try": 33999.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T20:44:52+00:00",
-     "stale": true
+     "checked_at": "2026-12-16T23:37:18+00:00",
+     "stale": false
     },
     {
      "store": "Robotistan",
@@ -1093,7 +1093,7 @@
      "price_try": 38129.74,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -1105,7 +1105,7 @@
      "price_try": 38556.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     }
    ]
@@ -1125,7 +1125,7 @@
      "price_try": 39049.88,
      "status": "pre_order",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -1137,7 +1137,7 @@
      "price_try": 39461.3,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -1146,10 +1146,10 @@
      "seller": "",
      "title": "Bambu Lab P2S Combo 3D Yazıcı",
      "url": "https://www.robolinkmarket.com/bambu-lab-p2s-combo-3d-yazici",
-     "price_try": 42183.0,
+     "price_try": 42204.0,
      "status": "pre_order",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -1161,7 +1161,7 @@
      "price_try": 42369.94,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -1173,7 +1173,7 @@
      "price_try": 42899.07,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -1185,7 +1185,7 @@
      "price_try": 43800.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -1197,7 +1197,7 @@
      "price_try": 41843.24,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -1209,7 +1209,7 @@
      "price_try": 43034.69,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -1221,7 +1221,7 @@
      "price_try": 44564.02,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -1233,7 +1233,7 @@
      "price_try": 44676.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -1245,8 +1245,8 @@
      "price_try": 46095.99,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T20:44:52+00:00",
-     "stale": true
+     "checked_at": "2026-12-16T23:37:18+00:00",
+     "stale": false
     },
     {
      "store": "Makerpazar",
@@ -1257,7 +1257,7 @@
      "price_try": 48872.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -1269,7 +1269,7 @@
      "price_try": 49920.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     }
    ]
@@ -1289,7 +1289,7 @@
      "price_try": 211246.45,
      "status": "pre_order",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -1301,7 +1301,7 @@
      "price_try": 186151.37,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     }
    ]
@@ -1321,7 +1321,7 @@
      "price_try": 205634.81,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -1333,7 +1333,7 @@
      "price_try": 205262.57,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -1342,10 +1342,10 @@
      "seller": "",
      "title": "BambuLab H2D Pro AMS Combo 3D Yazıcı",
      "url": "https://www.robolinkmarket.com/bambulab-h2d-pro-ams-combo-3d-yazici",
-     "price_try": 215887.49,
+     "price_try": 215993.99,
      "status": "out_of_stock",
      "note": "Store page mentions pre-order, but it cannot be ordered now.",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -1357,7 +1357,7 @@
      "price_try": 223380.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -1369,7 +1369,7 @@
      "price_try": 229101.96,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     }
    ]
@@ -1389,7 +1389,7 @@
      "price_try": 94209.41,
      "status": "pre_order",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -1401,8 +1401,8 @@
      "price_try": 90245.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T20:44:52+00:00",
-     "stale": true
+     "checked_at": "2026-12-16T23:37:18+00:00",
+     "stale": false
     },
     {
      "store": "FilamentMarketim",
@@ -1413,7 +1413,7 @@
      "price_try": 94086.94,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -1425,7 +1425,7 @@
      "price_try": 95821.8,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -1434,10 +1434,10 @@
      "seller": "",
      "title": "BambuLab H2D 3D Yazıcı",
      "url": "https://www.robolinkmarket.com/bambulab-h2d-3d-yazici",
-     "price_try": 96565.5,
+     "price_try": 96612.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -1449,7 +1449,7 @@
      "price_try": 96991.6,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -1461,7 +1461,7 @@
      "price_try": 104288.99,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -1473,7 +1473,7 @@
      "price_try": 109486.13,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     }
    ]
@@ -1493,7 +1493,7 @@
      "price_try": 106822.71,
      "status": "pre_order",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -1505,7 +1505,7 @@
      "price_try": 109479.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -1517,7 +1517,7 @@
      "price_try": 111234.59,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -1529,7 +1529,7 @@
      "price_try": 111394.42,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -1538,10 +1538,10 @@
      "seller": "",
      "title": "Bambu Lab H2D Combo 3D Yazıcı",
      "url": "https://www.robolinkmarket.com/bambu-lab-h2d-combo-3d-yazici",
-     "price_try": 113787.0,
+     "price_try": 113842.5,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -1553,7 +1553,7 @@
      "price_try": 114444.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -1565,7 +1565,7 @@
      "price_try": 118807.02,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -1577,7 +1577,7 @@
      "price_try": 109304.37,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -1589,7 +1589,7 @@
      "price_try": 109617.77,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -1601,8 +1601,8 @@
      "price_try": 115563.99,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T20:44:52+00:00",
-     "stale": true
+     "checked_at": "2026-12-16T23:37:18+00:00",
+     "stale": false
     },
     {
      "store": "Robotzade",
@@ -1613,7 +1613,7 @@
      "price_try": 118560.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     }
    ]
@@ -1633,7 +1633,7 @@
      "price_try": 107808.4,
      "status": "pre_order",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     }
    ]
@@ -1653,7 +1653,7 @@
      "price_try": 114732.96,
      "status": "pre_order",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -1665,7 +1665,7 @@
      "price_try": 184080.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     }
    ]
@@ -1685,7 +1685,7 @@
      "price_try": 128743.82,
      "status": "pre_order",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -1697,7 +1697,7 @@
      "price_try": 134061.07,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -1709,7 +1709,7 @@
      "price_try": 134197.15,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -1721,7 +1721,7 @@
      "price_try": 134640.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -1733,7 +1733,7 @@
      "price_try": 142518.46,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -1745,7 +1745,7 @@
      "price_try": 128767.86,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -1757,7 +1757,7 @@
      "price_try": 133039.03,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -1766,10 +1766,10 @@
      "seller": "",
      "title": "Bambu Lab H2D Lazer Full Combo 10W 3D Yazıcı",
      "url": "https://www.robolinkmarket.com/bambu-lab-h2d-lazer-full-combo-10w-3d-yazici",
-     "price_try": 146232.0,
+     "price_try": 146304.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -1781,8 +1781,8 @@
      "price_try": 158206.45,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T20:44:52+00:00",
-     "stale": true
+     "checked_at": "2026-12-16T23:37:18+00:00",
+     "stale": false
     }
    ]
   },
@@ -1801,7 +1801,7 @@
      "price_try": 150838.61,
      "status": "pre_order",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -1813,7 +1813,7 @@
      "price_try": 148578.3,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -1825,7 +1825,7 @@
      "price_try": 150734.26,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -1837,7 +1837,7 @@
      "price_try": 157060.38,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -1849,7 +1849,7 @@
      "price_try": 166977.77,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -1861,7 +1861,7 @@
      "price_try": 171360.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -1873,7 +1873,7 @@
      "price_try": 174319.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -1885,8 +1885,8 @@
      "price_try": 197777.61,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T20:44:52+00:00",
-     "stale": true
+     "checked_at": "2026-12-16T23:37:18+00:00",
+     "stale": false
     },
     {
      "store": "Robolink Market",
@@ -1894,10 +1894,10 @@
      "seller": "",
      "title": "Bambu Lab H2D Lazer Full Combo 40W 3D Yazıcı",
      "url": "https://www.robolinkmarket.com/bambu-lab-h2d-lazer-full-combo-40w-3d-yazici",
-     "price_try": 212197.49,
+     "price_try": 212300.99,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     }
    ]
@@ -1917,7 +1917,7 @@
      "price_try": 66967.69,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -1929,7 +1929,7 @@
      "price_try": 69733.79,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -1941,7 +1941,7 @@
      "price_try": 70102.99,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -1950,10 +1950,10 @@
      "seller": "",
      "title": "Bambu Lab H2S 3D Yazıcı",
      "url": "https://www.robolinkmarket.com/bambu-lab-h2s-3d-yazici",
-     "price_try": 71502.0,
+     "price_try": 71536.5,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -1965,7 +1965,7 @@
      "price_try": 74132.94,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -1977,7 +1977,7 @@
      "price_try": 69996.89,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -1989,7 +1989,7 @@
      "price_try": 78624.82,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     }
    ]
@@ -2009,7 +2009,7 @@
      "price_try": 76597.69,
      "status": "pre_order",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -2021,7 +2021,7 @@
      "price_try": 83232.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -2030,10 +2030,10 @@
      "seller": "",
      "title": "Bambu Lab H2S AMS Combo 3D Yazıcı",
      "url": "https://www.robolinkmarket.com/bambu-lab-h2s-ams-combo-3d-yazici",
-     "price_try": 78625.5,
+     "price_try": 78664.5,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -2045,7 +2045,7 @@
      "price_try": 79765.16,
      "status": "out_of_stock",
      "note": "Store page mentions pre-order, but it cannot be ordered now.",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -2057,7 +2057,7 @@
      "price_try": 79860.91,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -2069,7 +2069,7 @@
      "price_try": 82741.6,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -2081,7 +2081,7 @@
      "price_try": 84159.99,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -2093,7 +2093,7 @@
      "price_try": 84793.93,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -2105,7 +2105,7 @@
      "price_try": 89968.74,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -2117,7 +2117,7 @@
      "price_try": 90944.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -2129,7 +2129,7 @@
      "price_try": 93600.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     }
    ]
@@ -2149,7 +2149,7 @@
      "price_try": 105264.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -2161,7 +2161,7 @@
      "price_try": 105979.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -2173,7 +2173,7 @@
      "price_try": 108402.82,
      "status": "pre_order",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -2185,7 +2185,7 @@
      "price_try": 112881.2,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -2197,7 +2197,7 @@
      "price_try": 120565.34,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -2206,10 +2206,10 @@
      "seller": "",
      "title": "Bambu Lab H2S Lazer Full Combo 10W 3D Yazıcı",
      "url": "https://www.robolinkmarket.com/bambu-lab-h2s-lazer-full-combo-10w-3d-yazici",
-     "price_try": 102511.5,
+     "price_try": 102561.0,
      "status": "out_of_stock",
      "note": "Store page mentions pre-order, but it cannot be ordered now.",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -2221,7 +2221,7 @@
      "price_try": 104307.6,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -2233,7 +2233,7 @@
      "price_try": 108231.04,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -2245,7 +2245,7 @@
      "price_try": 112986.5,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     }
    ]
@@ -2265,7 +2265,7 @@
      "price_try": 116551.72,
      "status": "pre_order",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -2277,7 +2277,7 @@
      "price_try": 115773.03,
      "status": "out_of_stock",
      "note": "Store page mentions pre-order, but it cannot be ordered now.",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -2289,7 +2289,7 @@
      "price_try": 116816.98,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -2301,7 +2301,7 @@
      "price_try": 118122.25,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -2310,10 +2310,10 @@
      "seller": "",
      "title": "Bambu Lab H2C Combo 3D Yazıcı",
      "url": "https://www.robolinkmarket.com/bambu-lab-h2c-combo-3d-yazici",
-     "price_try": 120552.0,
+     "price_try": 120612.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -2325,7 +2325,7 @@
      "price_try": 122400.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -2337,7 +2337,7 @@
      "price_try": 131607.36,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -2349,7 +2349,7 @@
      "price_try": 132050.46,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -2361,7 +2361,7 @@
      "price_try": 132288.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -2373,7 +2373,7 @@
      "price_try": 132550.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -2385,8 +2385,8 @@
      "price_try": 134100.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T20:44:52+00:00",
-     "stale": true
+     "checked_at": "2026-12-16T23:37:18+00:00",
+     "stale": false
     },
     {
      "store": "Robotistan",
@@ -2397,7 +2397,7 @@
      "price_try": 141058.85,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     }
    ]
@@ -2417,7 +2417,7 @@
      "price_try": 156478.16,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -2429,7 +2429,7 @@
      "price_try": 168300.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -2441,7 +2441,7 @@
      "price_try": 176473.71,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -2453,7 +2453,7 @@
      "price_try": 141233.13,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -2465,7 +2465,7 @@
      "price_try": 146268.34,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -2477,7 +2477,7 @@
      "price_try": 156040.23,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -2486,10 +2486,10 @@
      "seller": "",
      "title": "Bambu Lab H2C Lazer Full Combo 10W 3D Yazıcı",
      "url": "https://www.robolinkmarket.com/bambu-lab-h2c-lazer-full-combo-10w-3d-yazici",
-     "price_try": 175292.99,
+     "price_try": 175379.99,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     }
    ]
@@ -2509,7 +2509,7 @@
      "price_try": 189720.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -2521,7 +2521,7 @@
      "price_try": 204160.95,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -2533,7 +2533,7 @@
      "price_try": 170288.98,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -2545,7 +2545,7 @@
      "price_try": 180539.14,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -2557,7 +2557,7 @@
      "price_try": 181028.73,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -2569,7 +2569,7 @@
      "price_try": 194131.35,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -2578,10 +2578,10 @@
      "seller": "",
      "title": "Bambu Lab H2C Lazer Full Combo 40W 3D Yazıcı",
      "url": "https://www.robolinkmarket.com/bambu-lab-h2c-lazer-full-combo-40w-3d-yazici",
-     "price_try": 202663.49,
+     "price_try": 202762.49,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     }
    ]
@@ -2598,10 +2598,10 @@
      "seller": "",
      "title": "Creality K2 Plus 3D Yazıcı",
      "url": "https://www.robolinkmarket.com/creality-k2-plus-3d-yazici-rlxa07-8526",
-     "price_try": 69195.0,
+     "price_try": 69228.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -2613,7 +2613,7 @@
      "price_try": 78196.27,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -2625,8 +2625,8 @@
      "price_try": 61473.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T20:44:52+00:00",
-     "stale": true
+     "checked_at": "2026-12-16T23:37:18+00:00",
+     "stale": false
     },
     {
      "store": "Makerpazar",
@@ -2637,7 +2637,7 @@
      "price_try": 70744.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -2649,7 +2649,7 @@
      "price_try": 76627.98,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -2661,7 +2661,7 @@
      "price_try": 77036.25,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -2673,7 +2673,7 @@
      "price_try": 77724.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -2685,7 +2685,7 @@
      "price_try": 79484.78,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     }
    ]
@@ -2705,7 +2705,7 @@
      "price_try": 74799.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -2714,10 +2714,10 @@
      "seller": "",
      "title": "Creality K2 Plus Combo 3D Yazıcı",
      "url": "https://www.robolinkmarket.com/creality-k2-plus-combo-3d-yazici-rlxa03-7539",
-     "price_try": 76882.5,
+     "price_try": 76921.5,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -2729,7 +2729,7 @@
      "price_try": 77631.15,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -2741,7 +2741,7 @@
      "price_try": 85680.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -2753,7 +2753,7 @@
      "price_try": 89310.69,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -2765,8 +2765,8 @@
      "price_try": 71200.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T20:44:52+00:00",
-     "stale": true
+     "checked_at": "2026-12-16T23:37:18+00:00",
+     "stale": false
     },
     {
      "store": "Robotistan",
@@ -2777,7 +2777,7 @@
      "price_try": 75713.58,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -2789,7 +2789,7 @@
      "price_try": 81120.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -2801,7 +2801,7 @@
      "price_try": 89166.53,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     }
    ]
@@ -2821,7 +2821,7 @@
      "price_try": 49662.89,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -2833,7 +2833,7 @@
      "price_try": 47178.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -2842,10 +2842,10 @@
      "seller": "",
      "title": "Creality Ender-5 Max 3D Yazıcı",
      "url": "https://www.robolinkmarket.com/creality-ender-5-max-3d-yazici",
-     "price_try": 50743.5,
+     "price_try": 50767.5,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -2857,7 +2857,7 @@
      "price_try": 50843.93,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -2869,7 +2869,7 @@
      "price_try": 51529.2,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -2881,7 +2881,7 @@
      "price_try": 51802.13,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     }
    ]
@@ -2901,7 +2901,7 @@
      "price_try": 23542.5,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -2913,7 +2913,7 @@
      "price_try": 23562.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -2925,8 +2925,8 @@
      "price_try": 24251.05,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-16T20:44:52+00:00",
-     "stale": true
+     "checked_at": "2026-12-16T23:37:18+00:00",
+     "stale": false
     },
     {
      "store": "3D Tekno Market",
@@ -2937,7 +2937,7 @@
      "price_try": 24602.59,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -2949,7 +2949,7 @@
      "price_try": 29189.62,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -2961,7 +2961,7 @@
      "price_try": 29980.63,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -2973,7 +2973,7 @@
      "price_try": 21050.66,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -2985,7 +2985,7 @@
      "price_try": 24651.6,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -2997,7 +2997,7 @@
      "price_try": 27499.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -3009,7 +3009,7 @@
      "price_try": 28582.52,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     }
    ]
@@ -3029,7 +3029,7 @@
      "price_try": 26789.05,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     }
    ]
@@ -3049,7 +3049,7 @@
      "price_try": 28322.84,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -3061,7 +3061,7 @@
      "price_try": 28593.78,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -3073,8 +3073,8 @@
      "price_try": 28899.99,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-16T20:44:52+00:00",
-     "stale": true
+     "checked_at": "2026-12-16T23:37:18+00:00",
+     "stale": false
     },
     {
      "store": "Robo90",
@@ -3085,7 +3085,7 @@
      "price_try": 29376.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -3097,7 +3097,7 @@
      "price_try": 29472.95,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -3109,7 +3109,7 @@
      "price_try": 24527.56,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -3121,7 +3121,7 @@
      "price_try": 27440.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -3133,7 +3133,7 @@
      "price_try": 27733.05,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -3142,10 +3142,10 @@
      "seller": "",
      "title": "ELEGOO Saturn 4 Ultra 16K 3D Yazıcı",
      "url": "https://www.robolinkmarket.com/elegoo-saturn-4-ultra-16k-3d-yazici",
-     "price_try": 27780.0,
+     "price_try": 27793.5,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -3157,7 +3157,7 @@
      "price_try": 28080.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -3169,7 +3169,7 @@
      "price_try": 28419.14,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     }
    ]
@@ -3189,7 +3189,7 @@
      "price_try": 35000.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -3201,7 +3201,7 @@
      "price_try": 35802.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -3213,8 +3213,8 @@
      "price_try": 36390.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-16T20:44:52+00:00",
-     "stale": true
+     "checked_at": "2026-12-16T23:37:18+00:00",
+     "stale": false
     },
     {
      "store": "3D Tekno Market",
@@ -3225,7 +3225,7 @@
      "price_try": 36903.89,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -3234,10 +3234,10 @@
      "seller": "",
      "title": "ELEGOO Saturn 4 Ultra 16K - ELEGOO Mercury Bundle",
      "url": "https://www.robolinkmarket.com/elegoo-saturn-4-ultra-16k-elegoo-mercury-bundle",
-     "price_try": 35674.5,
+     "price_try": 35691.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -3249,7 +3249,7 @@
      "price_try": 36977.4,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     },
     {
@@ -3261,7 +3261,7 @@
      "price_try": 45302.63,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-16T22:39:40+00:00",
+     "checked_at": "2026-12-16T23:37:18+00:00",
      "stale": false
     }
    ]
@@ -3281,14 +3281,18 @@
      "price_try": 43949.99,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-16T20:44:52+00:00",
-     "stale": true
+     "checked_at": "2026-12-16T23:37:18+00:00",
+     "stale": false
     }
    ]
   }
  ],
  "stores": {
   "covered": [
+   {
+    "name": "3D Printer Dünyası",
+    "offers": 0
+   },
    {
     "name": "3D Tekno Market",
     "offers": 22
@@ -3299,6 +3303,10 @@
    },
    {
     "name": "3DPazar",
+    "offers": 0
+   },
+   {
+    "name": "ABG Teknoloji",
     "offers": 0
    },
    {
@@ -3330,12 +3338,20 @@
     "offers": 26
    },
    {
+    "name": "Filameon",
+    "offers": 0
+   },
+   {
     "name": "Gaming.gen.tr",
     "offers": 0
    },
    {
     "name": "Makerpazar",
     "offers": 17
+   },
+   {
+    "name": "Matersan",
+    "offers": 20
    },
    {
     "name": "MetatechTR (Bambu Lab distributor)",
@@ -3366,6 +3382,10 @@
     "offers": 12
    },
    {
+    "name": "SAMM Market",
+    "offers": 0
+   },
+   {
     "name": "Teknodurak",
     "offers": 0
    },
@@ -3376,24 +3396,12 @@
   ],
   "not_covered": [
    {
-    "name": "3D Printer Dünyası",
-    "reason": "refuses automated reading (product list (sitemap) could not be read)"
-   },
-   {
     "name": "3D Yazıcı Türkiye",
     "reason": "prices only load inside a full browser"
    },
    {
-    "name": "ABG Teknoloji",
-    "reason": "refuses automated reading (product list (sitemap) could not be read)"
-   },
-   {
     "name": "Amazon.com.tr",
     "reason": "automated search returned none of these printers"
-   },
-   {
-    "name": "Filameon",
-    "reason": "refuses automated reading (product list (sitemap) could not be read)"
    },
    {
     "name": "Hepsiburada",
@@ -3416,10 +3424,6 @@
     "reason": "refuses automated reading (access denied)"
    },
    {
-    "name": "Matersan",
-    "reason": "refuses automated reading (HTTP 503)"
-   },
-   {
     "name": "MediaMarkt",
     "reason": "does not answer automated requests"
    },
@@ -3434,10 +3438,6 @@
    {
     "name": "PttAVM",
     "reason": "answers automated reading with a bot check"
-   },
-   {
-    "name": "SAMM Market",
-    "reason": "refuses automated reading (product list (sitemap) could not be read)"
    },
    {
     "name": "Sinerji",
