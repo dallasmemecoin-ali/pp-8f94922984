@@ -1,47 +1,7 @@
 {
  "robotistan": {
   "urls": [
-   "https://www.robotistan.com/bambu-lab-p1s-3d-yazici",
-   "https://www.robotistan.com/bambu-lab-p1s-3d-printer-en",
-   "https://www.robotistan.com/bambu-lab-p1s-combo-3d-yazici",
-   "https://www.robotistan.com/bambu-lab-p1s-combo-3d-printer-en",
-   "https://www.robotistan.com/elegoo-saturn-4-ultra",
-   "https://www.robotistan.com/elegoo-saturn-4-ultra-3d-printer",
-   "https://www.robotistan.com/creality-k2-plus-3d-yazici",
-   "https://www.robotistan.com/creality-k2-plus-cfs-multi-color-3d-printer-en",
-   "https://www.robotistan.com/xtool-p2s-class-iv-white",
-   "https://www.robotistan.com/xtool-p2s-class-iv-white-en",
-   "https://www.robotistan.com/creality-k2-plus-combo-3d-yazici",
-   "https://www.robotistan.com/elegoo-saturn-4-ultra-16k-3d-yazici",
-   "https://www.robotistan.com/elegoo-saturn-4-ultra-16k-3d-printer-en",
-   "https://www.robotistan.com/bambulab-h2d-3d-yazici",
-   "https://www.robotistan.com/bambulab-h2d-3dprinter-en",
-   "https://www.robotistan.com/bambulab-h2d-combo-3d-yazici",
-   "https://www.robotistan.com/bambulab-h2s-3d-yazici",
-   "https://www.robotistan.com/bambulab-h2s-3dprinter-en",
-   "https://www.robotistan.com/bambulab-h2s-ams-combo-3d-yazici",
-   "https://www.robotistan.com/creality-ender-5-max",
-   "https://www.robotistan.com/creality-ender5max-3dprinter-en",
-   "https://www.robotistan.com/bambulab-p2s-combo",
-   "https://www.robotistan.com/bambulab-p2s-combo-3dprinter-en",
-   "https://www.robotistan.com/bambulab-h2s-full-combo-10w-lazer",
-   "https://www.robotistan.com/bambulab-h2s-full-combo-10w-laser-3dprinter-en",
-   "https://www.robotistan.com/bambulab-h2d-laser-full-combo-10w-lazer",
-   "https://www.robotistan.com/bambulab-h2d-laser-full-combo-10w-laser-3dprinter-en",
-   "https://www.robotistan.com/elegoo-centauri-carbon-2-combo-3d-yazici",
-   "https://www.robotistan.com/elegoo-centauri-carbon-2-combo-3d-printer-en",
-   "https://www.robotistan.com/bambulab-h2d-pro-ams2-pro-combo",
-   "https://www.robotistan.com/bambu-lab-h2d-pro-ams2-pro-combo-en",
-   "https://www.robotistan.com/bambulab-h2c-combo-3d-yazici",
-   "https://www.robotistan.com/bambu-lab-h2c-combo-3d-printer-en",
-   "https://www.robotistan.com/creality-k2-plus-led-aydinlatma-kiti",
-   "https://www.robotistan.com/bambu-lab-x2d-combo-3d-yazici",
-   "https://www.robotistan.com/bambu-lab-x2d-combo-3d-printer",
-   "https://www.robotistan.com/bambu-lab-p2s-3d-yazici",
-   "https://www.robotistan.com/bambu-lab-p2s-3d-printer",
-   "https://www.robotistan.com/elegoo-saturn-4-ultra-16k-3d-yazici-outlet",
-   "https://www.robotistan.com/bambu-lab-a2l-combo-3d-yazici",
-   "https://www.robotistan.com/xtool-p2s-co2-lazer-kesim-kazima"
+   "https://www.robotistan.com/creality-k2-plus-led-aydinlatma-kiti"
   ],
   "skip": [
    "https://www.robotistan.com/bamboo-lab-p1p-3d-printer",
@@ -63,7 +23,7 @@
    "https://www.robotistan.com/tz4-0-bambu-lab-x1-p1p-yukseltilmis-hotend",
    "https://www.robotistan.com/xtool-p2s-55w-lazer-kesim-makinesi"
   ],
-  "discovered_at": "2026-12-17T04:48:37+00:00"
+  "discovered_at": "2026-12-17T11:42:15+00:00"
  },
  "robo90": {
   "urls": [
@@ -267,7 +227,7 @@
    "https://www.robo90.com/tz20-bambu-lab-p1p-p1s-tam-hotend-seti",
    "https://www.robo90.com/tz30-bambu-lab-p1p-p1s-tam-hotend-seti-gelismis-versiyon"
   ],
-  "discovered_at": "2026-12-17T04:48:37+00:00"
+  "discovered_at": "2026-12-17T11:42:15+00:00"
  },
  "porima": {
   "urls": [],
@@ -410,7 +370,7 @@
   "skip": [
    "https://www.direnc.net/elegoo-saturn-4-ultra-12k-recineli-msla-3d-yazici"
   ],
-  "discovered_at": "2026-12-17T04:48:37+00:00"
+  "discovered_at": "2026-12-17T11:42:15+00:00"
  },
  "metatech": {
   "urls": [
@@ -665,7 +625,7 @@
    "https://store.metatechtr.com/z-motor-for-p2s",
    "https://store.metatechtr.com/z-timing-pulley-for-p1p-p1s-x1-x1c-x1e"
   ],
-  "discovered_at": "2026-12-17T04:48:37+00:00"
+  "discovered_at": "2026-12-17T11:42:15+00:00"
  },
  "filamentmarketim": {
   "urls": [
@@ -819,7 +779,7 @@
    "https://www.filamentmarketim.com/phaetus-m4-conch-hotend-a1-a1-mini-h2c-h2d-h2s-p2s-x2d-0.4mm",
    "https://www.filamentmarketim.com/phaetus-m4-conch-hotend-silikon-corap-h2d"
   ],
-  "discovered_at": "2026-12-17T04:48:37+00:00"
+  "discovered_at": "2026-12-17T11:42:15+00:00"
  },
  "makerpazar": {
   "urls": [
@@ -884,7 +844,7 @@
    "https://makerpazar.com/elegoo-saturn-4-ultra-12k-3d-yazici",
    "https://makerpazar.com/reality-k2-k2-plus-k2-pro-hi-uyumlu-unicorn-quick-swap-nozzle"
   ],
-  "discovered_at": "2026-12-17T04:48:37+00:00"
+  "discovered_at": "2026-12-17T11:42:15+00:00"
  },
  "matersan": {
   "urls": [
@@ -986,7 +946,7 @@
    "https://www.matersan.com.tr/urun/xtool-p2s",
    "https://www.matersan.com.tr/urun/xtool-riser-base-p2-p2s"
   ],
-  "discovered_at": "2026-12-17T04:48:37+00:00"
+  "discovered_at": "2026-12-17T11:42:15+00:00"
  },
  "robolinkmarket": {
   "urls": [
@@ -1097,7 +1057,7 @@
    "https://www.robolinkmarket.com/phaetus-conch-m4-hotend-bambu-lab-h2d-uyumlu-04mm-degistirilebilir-nozzle",
    "https://www.robolinkmarket.com/xtool-p2s"
   ],
-  "discovered_at": "2026-12-17T04:48:37+00:00"
+  "discovered_at": "2026-12-17T11:42:15+00:00"
  },
  "robotzade": {
   "urls": [
@@ -1117,7 +1077,7 @@
   "skip": [
    "https://www.robotzade.com/urun/elegoo-saturn-4-ultra-12k-3d-yazici"
   ],
-  "discovered_at": "2026-12-17T04:48:37+00:00"
+  "discovered_at": "2026-12-17T11:42:15+00:00"
  },
  "motorobit": {
   "urls": [],
@@ -1125,27 +1085,27 @@
    "https://www.motorobit.com/bamboo-lab-x1-p1p-p1s-peipey-coated-spring-steel-magnetic-table-257x257mm",
    "https://www.motorobit.com/bambu-lab-x1-p1p-p1s-peipey-kapli-yay-celigi-manyetik-tabla-257x257mm"
   ],
-  "discovered_at": "2026-12-17T10:46:14+00:00"
+  "discovered_at": "2026-12-17T11:42:15+00:00"
  },
  "f1depo": {
   "urls": [],
   "skip": [],
-  "discovered_at": "2026-12-17T10:46:14+00:00"
+  "discovered_at": "2026-12-17T11:42:15+00:00"
  },
  "samm": {
   "urls": [],
   "skip": [],
-  "discovered_at": "2026-12-17T10:46:14+00:00"
+  "discovered_at": "2026-12-17T11:42:15+00:00"
  },
  "voltaj": {
   "urls": [],
   "skip": [],
-  "discovered_at": "2026-12-17T10:46:14+00:00"
+  "discovered_at": "2026-12-17T11:42:15+00:00"
  },
  "elektrovadi": {
   "urls": [],
   "skip": [],
-  "discovered_at": "2026-12-17T10:46:14+00:00"
+  "discovered_at": "2026-12-17T11:42:15+00:00"
  },
  "ucboyut": {
   "urls": [],
@@ -1158,46 +1118,46 @@
    "https://depo3d.com/bambu-lab-a2l-3d-yazici"
   ],
   "skip": [],
-  "discovered_at": "2026-12-17T04:48:37+00:00"
+  "discovered_at": "2026-12-17T11:42:15+00:00"
  },
  "boyutkat": {
   "urls": [],
   "skip": [],
-  "discovered_at": "2026-12-17T10:46:14+00:00"
+  "discovered_at": "2026-12-17T11:42:15+00:00"
  },
  "teknodurak": {
   "urls": [],
   "skip": [],
-  "discovered_at": "2026-12-17T10:46:14+00:00"
+  "discovered_at": "2026-12-17T11:42:15+00:00"
  },
  "abgteknoloji": {
   "urls": [],
   "skip": [],
-  "discovered_at": "2026-12-17T10:46:14+00:00"
+  "discovered_at": "2026-12-17T11:42:15+00:00"
  },
  "3dpazar": {
   "urls": [],
   "skip": [],
-  "discovered_at": "2026-12-17T10:46:14+00:00"
+  "discovered_at": "2026-12-17T11:42:15+00:00"
  },
  "filameon": {
   "urls": [],
   "skip": [],
-  "discovered_at": "2026-12-17T10:46:14+00:00"
+  "discovered_at": "2026-12-17T11:42:15+00:00"
  },
  "gaming": {
   "urls": [],
   "skip": [],
-  "discovered_at": "2026-12-17T09:51:35+00:00"
+  "discovered_at": "2026-12-17T11:42:15+00:00"
  },
  "botech": {
   "urls": [],
   "skip": [],
-  "discovered_at": "2026-12-17T10:46:14+00:00"
+  "discovered_at": "2026-12-17T11:42:15+00:00"
  },
  "3dprinterdunyasi": {
   "urls": [],
   "skip": [],
-  "discovered_at": "2026-12-17T08:55:24+00:00"
+  "discovered_at": "2026-12-17T11:42:15+00:00"
  }
 }
