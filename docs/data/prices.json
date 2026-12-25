@@ -1,9 +1,9 @@
 {
- "collected_at": "2026-12-25T12:53:22+00:00",
+ "collected_at": "2026-12-25T19:17:00+00:00",
  "rate": {
-  "usd_try": 51.5658,
+  "usd_try": 51.6167,
   "source": "Truncgil Finans",
-  "at": "2026-12-25T12:55:12+00:00"
+  "at": "2026-12-25T19:18:31+00:00"
  },
  "models": [
   {
@@ -18,10 +18,10 @@
      "seller": "",
      "title": "Bambu Lab X2D 3D Printer",
      "url": "https://store.metatechtr.com/bambu-lab-x2d-3d-printer",
-     "price_try": 37669.49,
+     "price_try": 37765.09,
      "status": "pre_order",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -30,10 +30,10 @@
      "seller": "",
      "title": "Bambu Lab X2D 3D Yazıcı",
      "url": "https://3dcim.com/bambu-lab-x2d-3d-yazici",
-     "price_try": 39363.86,
+     "price_try": 39395.96,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -45,7 +45,7 @@
      "price_try": 39752.41,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -57,7 +57,7 @@
      "price_try": 40381.5,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -69,7 +69,7 @@
      "price_try": 43260.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     }
    ]
@@ -86,10 +86,10 @@
      "seller": "",
      "title": "Bambu Lab X2D Combo 3D Printer",
      "url": "https://store.metatechtr.com/bambu-lab-x2d-combo-3d-printer",
-     "price_try": 50491.32,
+     "price_try": 50619.47,
      "status": "pre_order",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -101,7 +101,7 @@
      "price_try": 52813.91,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -113,7 +113,7 @@
      "price_try": 54194.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -125,7 +125,7 @@
      "price_try": 54391.5,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -137,7 +137,7 @@
      "price_try": 55002.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -146,10 +146,10 @@
      "seller": "",
      "title": "Bambu Lab X2D AMS Combo 3D Yazıcı",
      "url": "https://3dcim.com/bambu-lab-x2d-ams-combo-3d-yazici",
-     "price_try": 55318.73,
+     "price_try": 55363.84,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -158,10 +158,10 @@
      "seller": "",
      "title": "Bambu Lab X2D AMS Combo 3D Yazıcı",
      "url": "https://www.3dteknomarket.com/products/bambu-lab-x2d-ams-combo-3d-yazici",
-     "price_try": 55427.95,
+     "price_try": 55568.66,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -170,10 +170,10 @@
      "seller": "",
      "title": "Bambu Lab X2D Combo 3D Yazıcı",
      "url": "https://www.robotistan.com/bambu-lab-x2d-combo-3d-yazici",
-     "price_try": 60038.12,
+     "price_try": 60087.04,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -185,7 +185,7 @@
      "price_try": 50972.46,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -197,7 +197,7 @@
      "price_try": 57671.76,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     }
    ]
@@ -217,7 +217,7 @@
      "price_try": 59000.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     }
    ]
@@ -237,7 +237,7 @@
      "price_try": 21889.13,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -246,10 +246,10 @@
      "seller": "",
      "title": "Bambu Lab A2L 3D Printer",
      "url": "https://store.metatechtr.com/bambu-lab-a2l-3d-printer",
-     "price_try": 22813.97,
+     "price_try": 22871.88,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -258,10 +258,10 @@
      "seller": "",
      "title": "Bambu Lab A2L 3D Yazıcı",
      "url": "https://www.3dteknomarket.com/products/bambu-lab-a2l-3d-yazici",
-     "price_try": 23035.5,
+     "price_try": 23093.98,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -273,7 +273,7 @@
      "price_try": 23851.44,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -285,7 +285,7 @@
      "price_try": 24599.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -297,7 +297,7 @@
      "price_try": 24648.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -309,7 +309,7 @@
      "price_try": 24723.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -318,10 +318,10 @@
      "seller": "",
      "title": "Bambu Lab A2L 3D Yazıcı",
      "url": "https://3dcim.com/bambu-lab-a2l-3d-yazici",
-     "price_try": 24774.28,
+     "price_try": 24794.48,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -333,7 +333,7 @@
      "price_try": 25956.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -345,7 +345,7 @@
      "price_try": 26500.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -357,7 +357,7 @@
      "price_try": 24449.99,
      "status": "out_of_stock",
      "note": "Store page mentions pre-order, but it cannot be ordered now.",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -369,7 +369,7 @@
      "price_try": 25225.03,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     }
    ]
@@ -389,7 +389,7 @@
      "price_try": 27602.49,
      "status": "pre_order",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -401,7 +401,7 @@
      "price_try": 27602.49,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -410,10 +410,10 @@
      "seller": "",
      "title": "Bambu Lab A2L Combo 3D Printer",
      "url": "https://store.metatechtr.com/bambu-lab-a2l-combo-3d-printer",
-     "price_try": 29269.09,
+     "price_try": 29343.38,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -422,10 +422,10 @@
      "seller": "",
      "title": "Bambu Lab A2L Combo 3D Yazıcı",
      "url": "https://www.3dteknomarket.com/products/bambu-lab-a2l-combo-3d-yazici",
-     "price_try": 29553.0,
+     "price_try": 29628.02,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -437,7 +437,7 @@
      "price_try": 30888.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -449,7 +449,7 @@
      "price_try": 31419.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -461,7 +461,7 @@
      "price_try": 30941.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -470,10 +470,10 @@
      "seller": "",
      "title": "Bambu Lab A2L Combo 3D Yazıcı",
      "url": "https://3dcim.com/bambu-lab-a2l-combo-3d-yazici",
-     "price_try": 31829.9,
+     "price_try": 31855.85,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -485,7 +485,7 @@
      "price_try": 32008.43,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -497,7 +497,7 @@
      "price_try": 32362.92,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -509,7 +509,7 @@
      "price_try": 32639.99,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -521,7 +521,7 @@
      "price_try": 33372.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -530,10 +530,10 @@
      "seller": "",
      "title": "Bambu Lab A2L Combo 3D Yazıcı",
      "url": "https://www.robotistan.com/bambu-lab-a2l-combo-3d-yazici",
-     "price_try": 35562.39,
+     "price_try": 35591.37,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     }
    ]
@@ -553,7 +553,7 @@
      "price_try": 25000.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -562,10 +562,10 @@
      "seller": "",
      "title": "Bambu Lab P1P 3D Yazıcı",
      "url": "https://www.3dteknomarket.com/products/bambu-lab-p1p-3d-yazici",
-     "price_try": 26019.37,
+     "price_try": 26085.42,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -574,10 +574,10 @@
      "seller": "",
      "title": "Bambu Lab P1P 3D Printer",
      "url": "https://store.metatechtr.com/bambu-lab-p1p-3d-printer",
-     "price_try": 26772.75,
+     "price_try": 26840.7,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -589,7 +589,7 @@
      "price_try": 28576.23,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -598,10 +598,10 @@
      "seller": "",
      "title": "Bambu Lab P1P 3D Yazıcı",
      "url": "https://3dcim.com/bambulab-p1p-720",
-     "price_try": 28735.87,
+     "price_try": 28759.3,
      "status": "out_of_stock",
      "note": "Store page mentions pre-order, but it cannot be ordered now.",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -613,7 +613,7 @@
      "price_try": 30975.9,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -625,7 +625,7 @@
      "price_try": 34612.5,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -637,7 +637,7 @@
      "price_try": 35903.71,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     }
    ]
@@ -657,7 +657,7 @@
      "price_try": 20795.45,
      "status": "pre_order",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -669,7 +669,7 @@
      "price_try": 20795.45,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -678,10 +678,10 @@
      "seller": "",
      "title": "Bambu Lab P1S 3D Printer",
      "url": "https://store.metatechtr.com/bambu-lab-p1s-3d-printers",
-     "price_try": 22813.97,
+     "price_try": 22871.88,
      "status": "pre_order",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -693,7 +693,7 @@
      "price_try": 23748.19,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -705,7 +705,7 @@
      "price_try": 25240.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -717,7 +717,7 @@
      "price_try": 25279.5,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -729,7 +729,7 @@
      "price_try": 26265.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -738,10 +738,10 @@
      "seller": "",
      "title": "Bambu Lab P1S 3D Yazıcı",
      "url": "https://www.3dteknomarket.com/products/bambu-lab-p1s-3d-yazici",
-     "price_try": 23035.5,
+     "price_try": 23093.98,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -750,10 +750,10 @@
      "seller": "",
      "title": "Bambu Lab P1S 3D Yazıcı",
      "url": "https://3dcim.com/bambu-lab-p1s-719",
-     "price_try": 23840.11,
+     "price_try": 23859.55,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -762,10 +762,10 @@
      "seller": "",
      "title": "Bambu Lab P1S 3D Yazıcı",
      "url": "https://www.robotistan.com/bambu-lab-p1s-3d-yazici",
-     "price_try": 25089.29,
+     "price_try": 25109.73,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -777,7 +777,7 @@
      "price_try": 25999.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -789,7 +789,7 @@
      "price_try": 26415.28,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -801,7 +801,7 @@
      "price_try": 32760.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     }
    ]
@@ -821,7 +821,7 @@
      "price_try": 39236.14,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -830,10 +830,10 @@
      "seller": "",
      "title": "Bambu Lab P1S AMS 2 Pro Combo 3D Yazıcı",
      "url": "https://3dcim.com/bambu-lab-p1s-ams-2-pro-combo-3d-yazici",
-     "price_try": 40892.13,
+     "price_try": 40925.47,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -845,7 +845,7 @@
      "price_try": 42783.63,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -857,7 +857,7 @@
      "price_try": 46480.5,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     }
    ]
@@ -874,10 +874,10 @@
      "seller": "",
      "title": "Bambu Lab P1S Combo 3D Printer (AMS üniteli)",
      "url": "https://store.metatechtr.com/bambu-lab-p1s-3d-printer-combo-with-ams",
-     "price_try": 30683.91,
+     "price_try": 30761.79,
      "status": "pre_order",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -886,10 +886,10 @@
      "seller": "",
      "title": "Bambu Lab P1S Combo 3D Yazıcı",
      "url": "https://www.3dteknomarket.com/products/bambu-lab-p1s-combo-3d-yazici",
-     "price_try": 30981.65,
+     "price_try": 31060.29,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -901,7 +901,7 @@
      "price_try": 33019.5,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -910,10 +910,10 @@
      "seller": "",
      "title": "Bambu Lab P1S Combo 3D Yazıcı",
      "url": "https://3dcim.com/bambulab-p1s-combo-718",
-     "price_try": 33222.14,
+     "price_try": 33249.23,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -925,7 +925,7 @@
      "price_try": 34008.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -937,7 +937,7 @@
      "price_try": 34279.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -949,7 +949,7 @@
      "price_try": 34999.99,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -961,7 +961,7 @@
      "price_try": 35844.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -973,7 +973,7 @@
      "price_try": 32252.44,
      "status": "out_of_stock",
      "note": "Store page mentions pre-order, but it cannot be ordered now.",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -985,7 +985,7 @@
      "price_try": 33557.23,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -994,10 +994,10 @@
      "seller": "",
      "title": "Bambu Lab P1S Combo 3D Yazıcı",
      "url": "https://www.robotistan.com/bambu-lab-p1s-combo-3d-yazici",
-     "price_try": 33814.57,
+     "price_try": 33842.13,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -1009,7 +1009,7 @@
      "price_try": 35367.59,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     }
    ]
@@ -1026,10 +1026,10 @@
      "seller": "",
      "title": "Bambu Lab P2S 3D Printer",
      "url": "https://store.metatechtr.com/bambu-lab-p2s-3d-printer",
-     "price_try": 29269.09,
+     "price_try": 29343.38,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -1038,10 +1038,10 @@
      "seller": "",
      "title": "Bambu Lab P2S 3D Yazıcı",
      "url": "https://3dcim.com/bambu-lab-p2s-3d-yazici",
-     "price_try": 32295.76,
+     "price_try": 32322.09,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -1053,7 +1053,7 @@
      "price_try": 32572.5,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -1065,7 +1065,7 @@
      "price_try": 35844.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -1074,10 +1074,10 @@
      "seller": "",
      "title": "Bambu Lab P2S 3D Yazıcı",
      "url": "https://www.3dteknomarket.com/products/bambu-lab-p2s-3d-yazici",
-     "price_try": 29553.0,
+     "price_try": 29628.02,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -1089,7 +1089,7 @@
      "price_try": 30614.51,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -1101,7 +1101,7 @@
      "price_try": 31573.1,
      "status": "out_of_stock",
      "note": "Store page mentions pre-order, but it cannot be ordered now.",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -1113,7 +1113,7 @@
      "price_try": 32079.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -1125,7 +1125,7 @@
      "price_try": 33889.42,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -1146,10 +1146,10 @@
      "seller": "",
      "title": "Bambu Lab P2S - 3D Yazıcı",
      "url": "https://www.robotistan.com/bambu-lab-p2s-3d-yazici",
-     "price_try": 38298.3,
+     "price_try": 38329.51,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     }
    ]
@@ -1166,10 +1166,10 @@
      "seller": "",
      "title": "Bambu Lab P2S Combo 3D Printer",
      "url": "https://store.metatechtr.com/bambu-lab-p2s-combo-3d-printer",
-     "price_try": 39084.4,
+     "price_try": 39183.6,
      "status": "pre_order",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -1178,10 +1178,10 @@
      "seller": "",
      "title": "Bambu Lab P2S Combo 3D Yazıcı",
      "url": "https://www.3dteknomarket.com/products/bambu-lab-p2s-combo-3d-yazici",
-     "price_try": 39463.81,
+     "price_try": 39563.98,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -1193,7 +1193,7 @@
      "price_try": 42591.86,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -1205,7 +1205,7 @@
      "price_try": 42993.6,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -1217,7 +1217,7 @@
      "price_try": 43800.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -1229,7 +1229,7 @@
      "price_try": 45114.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -1241,7 +1241,7 @@
      "price_try": 41843.24,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -1253,7 +1253,7 @@
      "price_try": 42390.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -1262,10 +1262,10 @@
      "seller": "",
      "title": "Bambu Lab P2S Combo 3D Yazıcı",
      "url": "https://3dcim.com/bambu-lab-p2s-combo-3d-yazici",
-     "price_try": 43088.71,
+     "price_try": 43123.85,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -1274,10 +1274,10 @@
      "seller": "",
      "title": "Bambu Lab P2S Combo",
      "url": "https://www.robotistan.com/bambulab-p2s-combo",
-     "price_try": 43224.94,
+     "price_try": 43260.16,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -1289,7 +1289,7 @@
      "price_try": 44761.04,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -1313,7 +1313,7 @@
      "price_try": 48872.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     }
    ]
@@ -1330,10 +1330,10 @@
      "seller": "",
      "title": "Bambu Lab H2D Pro 3D Printer",
      "url": "https://store.metatechtr.com/bambu-lab-h2d-pro-3d-printer",
-     "price_try": 211433.23,
+     "price_try": 211969.86,
      "status": "pre_order",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -1345,7 +1345,7 @@
      "price_try": 186974.33,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     }
    ]
@@ -1362,10 +1362,10 @@
      "seller": "",
      "title": "BambuLab H2D Pro AMS Combo",
      "url": "https://3dcim.com/bambulab-h2d-pro-ams-combo-2425",
-     "price_try": 206543.87,
+     "price_try": 206712.29,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -1374,10 +1374,10 @@
      "seller": "",
      "title": "Bambu Lab H2D AMS Pro 3D Yazıcı",
      "url": "https://www.3dteknomarket.com/products/bambu-lab-h2d-ams-pro-3d-yazici",
-     "price_try": 205275.63,
+     "price_try": 205796.72,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -1389,7 +1389,7 @@
      "price_try": 216947.99,
      "status": "out_of_stock",
      "note": "Store page mentions pre-order, but it cannot be ordered now.",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -1401,7 +1401,7 @@
      "price_try": 225570.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -1410,10 +1410,10 @@
      "seller": "",
      "title": "Bambu Lab H2D Pro AMS Combo",
      "url": "https://www.robotistan.com/bambulab-h2d-pro-ams2-pro-combo",
-     "price_try": 230114.77,
+     "price_try": 230302.28,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     }
    ]
@@ -1430,10 +1430,10 @@
      "seller": "",
      "title": "Bambu Lab H2D 3D Printer",
      "url": "https://store.metatechtr.com/bambu-lab-h2d-3d-printer",
-     "price_try": 94292.71,
+     "price_try": 94532.03,
      "status": "pre_order",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -1445,8 +1445,8 @@
      "price_try": 90245.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T10:46:56+00:00",
-     "stale": true
+     "checked_at": "2026-12-25T19:17:00+00:00",
+     "stale": false
     },
     {
      "store": "FilamentMarketim",
@@ -1457,7 +1457,7 @@
      "price_try": 94579.75,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -1466,10 +1466,10 @@
      "seller": "",
      "title": "Bambu Lab H2D 3D Yazıcı",
      "url": "https://3dcim.com/bambu-lab-h2d-3d-printer",
-     "price_try": 96245.4,
+     "price_try": 96323.88,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -1481,7 +1481,7 @@
      "price_try": 97039.5,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -1490,10 +1490,10 @@
      "seller": "",
      "title": "Bambu Lab H2D 3D Yazıcı",
      "url": "https://www.3dteknomarket.com/products/bambu-lab-h2d-3d-yazici",
-     "price_try": 97077.33,
+     "price_try": 97323.76,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -1505,7 +1505,7 @@
      "price_try": 104750.05,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -1514,10 +1514,10 @@
      "seller": "",
      "title": "Bambu Lab H2D 3D Yazıcı",
      "url": "https://www.robotistan.com/bambulab-h2d-3d-yazici",
-     "price_try": 109970.14,
+     "price_try": 110059.75,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     }
    ]
@@ -1534,10 +1534,10 @@
      "seller": "",
      "title": "Bambu Lab H2D Combo 3D Printer",
      "url": "https://store.metatechtr.com/bambu-lab-h2d-combo-3d-printer",
-     "price_try": 106917.17,
+     "price_try": 107188.53,
      "status": "pre_order",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -1549,7 +1549,7 @@
      "price_try": 109479.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -1558,22 +1558,10 @@
      "seller": "",
      "title": "Bambu Lab H2D Combo 3D Yazıcı",
      "url": "https://3dcim.com/bambu-lab-h2d-combo-3d-printer",
-     "price_try": 111726.33,
+     "price_try": 111817.43,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
-     "stale": false
-    },
-    {
-     "store": "FilamentMarketim",
-     "store_id": "filamentmarketim",
-     "seller": "",
-     "title": "Bambu Lab H2D Ams Combo 3D Yazıcı",
-     "url": "https://www.filamentmarketim.com/bambu-lab-h2d-combo",
-     "price_try": 111977.88,
-     "status": "in_stock",
-     "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -1585,7 +1573,7 @@
      "price_try": 114346.5,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -1597,7 +1585,7 @@
      "price_try": 115566.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -1606,10 +1594,22 @@
      "seller": "",
      "title": "Bambu Lab H2D AMS Combo 3D Yazıcı",
      "url": "https://www.3dteknomarket.com/products/bambu-lab-h2d-ams-combo-3d-yazici",
-     "price_try": 109624.74,
+     "price_try": 109903.02,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
+     "stale": false
+    },
+    {
+     "store": "FilamentMarketim",
+     "store_id": "filamentmarketim",
+     "seller": "",
+     "title": "Bambu Lab H2D Ams Combo 3D Yazıcı",
+     "url": "https://www.filamentmarketim.com/bambu-lab-h2d-combo",
+     "price_try": 111977.88,
+     "status": "out_of_stock",
+     "note": "",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -1621,8 +1621,8 @@
      "price_try": 115563.99,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T10:46:56+00:00",
-     "stale": true
+     "checked_at": "2026-12-25T19:17:00+00:00",
+     "stale": false
     },
     {
      "store": "Robotistan",
@@ -1630,10 +1630,10 @@
      "seller": "",
      "title": "Bambu Lab H2D Combo 3D Yazıcı",
      "url": "https://www.robotistan.com/bambulab-h2d-combo-3d-yazici",
-     "price_try": 116625.78,
+     "price_try": 116720.81,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -1645,7 +1645,7 @@
      "price_try": 118560.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -1657,7 +1657,7 @@
      "price_try": 119332.26,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     }
    ]
@@ -1674,10 +1674,10 @@
      "seller": "",
      "title": "Bambu Lab H2D Combo AMS HT Bundle 3D Printer",
      "url": "https://store.metatechtr.com/bambu-lab-h2d-combo-ams-ht-bundle3d-printer",
-     "price_try": 107903.72,
+     "price_try": 108177.59,
      "status": "pre_order",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     }
    ]
@@ -1694,10 +1694,10 @@
      "seller": "",
      "title": "Bambu Lab H2D Combo Dual AMS 2 Pro Bundle 3D Printer",
      "url": "https://store.metatechtr.com/bambu-lab-h2d-combo-dual-ams-2-pro-bundle-3dprinter",
-     "price_try": 114834.41,
+     "price_try": 115125.87,
      "status": "pre_order",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -1709,7 +1709,7 @@
      "price_try": 184080.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     }
    ]
@@ -1726,10 +1726,10 @@
      "seller": "",
      "title": "Bambu Lab H2D Laser Combo 3D Printer 10W",
      "url": "https://store.metatechtr.com/bambu-lab-h2d-laser-combo-3d-printer-10w",
-     "price_try": 128857.66,
+     "price_try": 129184.71,
      "status": "pre_order",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -1741,7 +1741,7 @@
      "price_try": 132870.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -1750,10 +1750,10 @@
      "seller": "",
      "title": "Bambu Lab H2D Laser Combo 3D Yazıcı 10W",
      "url": "https://3dcim.com/bambu-lab-h2d-laser-combo-3d-printer-10w",
-     "price_try": 134653.73,
+     "price_try": 134763.53,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -1765,7 +1765,7 @@
      "price_try": 134900.04,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -1777,7 +1777,7 @@
      "price_try": 143148.53,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -1786,10 +1786,10 @@
      "seller": "",
      "title": "Bambu Lab H2D Laser Full Combo 10W 3D Yazıcı",
      "url": "https://www.3dteknomarket.com/products/bambu-lab-h2d-laser-full-combo-10w-3d-yazici",
-     "price_try": 128776.05,
+     "price_try": 129102.95,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -1798,10 +1798,10 @@
      "seller": "",
      "title": "Bambu Lab H2D Laser Full Combo - 10W Lazer",
      "url": "https://www.robotistan.com/bambulab-h2d-laser-full-combo-10w-lazer",
-     "price_try": 133627.17,
+     "price_try": 133736.05,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -1813,7 +1813,7 @@
      "price_try": 146950.5,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -1842,10 +1842,10 @@
      "seller": "",
      "title": "Bambu Lab H2D Laser Combo 3D Printer 40W",
      "url": "https://store.metatechtr.com/bambu-lab-h2d-laser-combo-3d-printer-40w",
-     "price_try": 150971.99,
+     "price_try": 151355.16,
      "status": "pre_order",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -1854,10 +1854,10 @@
      "seller": "",
      "title": "Bambu Lab H2D Laser Full Combo 40W 3D Yazıcı",
      "url": "https://www.3dteknomarket.com/products/bambu-lab-h2d-laser-full-combo-40w-3d-yazici",
-     "price_try": 148587.75,
+     "price_try": 148964.94,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -1869,7 +1869,7 @@
      "price_try": 151523.78,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -1878,10 +1878,10 @@
      "seller": "",
      "title": "Bambu Lab H2D Laser Combo 3D Yazıcı 40W",
      "url": "https://3dcim.com/bambu-lab-h2d-laser-combo-3d-printer-40w",
-     "price_try": 157754.71,
+     "price_try": 157883.35,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -1893,7 +1893,7 @@
      "price_try": 167715.97,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -1905,7 +1905,7 @@
      "price_try": 173040.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -1917,7 +1917,7 @@
      "price_try": 174319.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -1941,7 +1941,7 @@
      "price_try": 213239.99,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     }
    ]
@@ -1958,10 +1958,10 @@
      "seller": "",
      "title": "Bambu Lab H2S 3D Printer",
      "url": "https://store.metatechtr.com/bambu-lab-h2s-3d-printer",
-     "price_try": 67026.91,
+     "price_try": 67197.03,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -1970,22 +1970,10 @@
      "seller": "",
      "title": "Bambu Lab H2S 3D Printer",
      "url": "https://3dcim.com/bambu-lab-h2s-3d-printer",
-     "price_try": 70042.06,
+     "price_try": 70099.18,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
-     "stale": false
-    },
-    {
-     "store": "FilamentMarketim",
-     "store_id": "filamentmarketim",
-     "seller": "",
-     "title": "Bambu Lab H2S 3D Yazıcı",
-     "url": "https://www.filamentmarketim.com/bambu-lab-h2s-3d-yazici",
-     "price_try": 70470.17,
-     "status": "in_stock",
-     "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -1997,7 +1985,19 @@
      "price_try": 71853.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
+     "stale": false
+    },
+    {
+     "store": "FilamentMarketim",
+     "store_id": "filamentmarketim",
+     "seller": "",
+     "title": "Bambu Lab H2S 3D Yazıcı",
+     "url": "https://www.filamentmarketim.com/bambu-lab-h2s-3d-yazici",
+     "price_try": 72277.1,
+     "status": "in_stock",
+     "note": "",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -2009,7 +2009,7 @@
      "price_try": 74460.68,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -2018,10 +2018,10 @@
      "seller": "",
      "title": "Bambu Lab H2S 3D Yazıcı",
      "url": "https://www.3dteknomarket.com/products/bambu-lab-h2s-3d-yazici",
-     "price_try": 70001.34,
+     "price_try": 70179.04,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -2030,10 +2030,10 @@
      "seller": "",
      "title": "Bambu Lab H2S 3D Yazıcı",
      "url": "https://www.robotistan.com/bambulab-h2s-3d-yazici",
-     "price_try": 78972.4,
+     "price_try": 79036.75,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     }
    ]
@@ -2050,10 +2050,10 @@
      "seller": "",
      "title": "Bambu Lab H2S Combo 3D Printer",
      "url": "https://store.metatechtr.com/bambu-lab-h2s-combo-3d-printer",
-     "price_try": 76665.42,
+     "price_try": 76860.0,
      "status": "pre_order",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -2062,10 +2062,10 @@
      "seller": "",
      "title": "Bambu Lab H2S AMS Combo 3D Yazıcı",
      "url": "https://www.3dteknomarket.com/products/bambu-lab-h2s-ams-combo-3d-yazici",
-     "price_try": 82746.87,
+     "price_try": 82956.92,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -2077,7 +2077,7 @@
      "price_try": 79012.5,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -2086,10 +2086,10 @@
      "seller": "",
      "title": "Bambu Lab H2S AMS Combo 3D Yazıcı",
      "url": "https://3dcim.com/bambu-lab-h2s-ams-combo-3d-yazici",
-     "price_try": 80117.78,
+     "price_try": 80183.11,
      "status": "out_of_stock",
      "note": "Store page mentions pre-order, but it cannot be ordered now.",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -2101,7 +2101,7 @@
      "price_try": 80279.21,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -2113,7 +2113,7 @@
      "price_try": 84048.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -2125,7 +2125,7 @@
      "price_try": 84159.99,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -2137,7 +2137,7 @@
      "price_try": 85168.8,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -2146,10 +2146,10 @@
      "seller": "",
      "title": "Bambu Lab H2S AMS Combo 3D Yazıcı",
      "url": "https://www.robotistan.com/bambulab-h2s-ams-combo-3d-yazici",
-     "price_try": 90366.47,
+     "price_try": 90440.11,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -2161,7 +2161,7 @@
      "price_try": 90944.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -2173,7 +2173,7 @@
      "price_try": 93600.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     }
    ]
@@ -2185,15 +2185,27 @@
    "name": "Bambu Lab H2S Laser Full Combo 10W",
    "offers": [
     {
+     "store": "MetatechTR (Bambu Lab distributor)",
+     "store_id": "metatech",
+     "seller": "",
+     "title": "Bambu Lab H2S Laser Combo 3D Printer 10W",
+     "url": "https://store.metatechtr.com/bambu-lab-h2s-laser-combo-3d-printer",
+     "price_try": 108774.05,
+     "status": "pre_order",
+     "note": "",
+     "checked_at": "2026-12-25T19:17:00+00:00",
+     "stale": false
+    },
+    {
      "store": "3DCim",
      "store_id": "3dcim",
      "seller": "",
      "title": "BambuLab H2S Full Combo - 10W Laser",
      "url": "https://3dcim.com/bambulab-h2s-full-combo-10w-laser-2336",
-     "price_try": 113380.22,
+     "price_try": 113472.68,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -2205,7 +2217,7 @@
      "price_try": 114330.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -2217,7 +2229,7 @@
      "price_try": 121098.35,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -2229,7 +2241,7 @@
      "price_try": 103014.0,
      "status": "out_of_stock",
      "note": "Store page mentions pre-order, but it cannot be ordered now.",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -2238,10 +2250,10 @@
      "seller": "",
      "title": "Bambu Lab H2S Full Combo - 10W Lazer",
      "url": "https://www.robotistan.com/bambulab-h2s-full-combo-10w-lazer",
-     "price_try": 104768.72,
+     "price_try": 104854.09,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -2253,7 +2265,7 @@
      "price_try": 105979.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -2262,22 +2274,10 @@
      "seller": "",
      "title": "Bambu Lab H2S Lazer Full Combo 3D Yazıcı",
      "url": "https://www.3dteknomarket.com/products/bambu-lab-h2s-lazer-full-combo-3d-yazici",
-     "price_try": 108237.92,
+     "price_try": 108512.68,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
-     "stale": false
-    },
-    {
-     "store": "MetatechTR (Bambu Lab distributor)",
-     "store_id": "metatech",
-     "seller": "",
-     "title": "Bambu Lab H2S Laser Combo 3D Printer 10W",
-     "url": "https://store.metatechtr.com/bambu-lab-h2s-laser-combo-3d-printer",
-     "price_try": 108498.68,
-     "status": "out_of_stock",
-     "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -2289,7 +2289,7 @@
      "price_try": 113578.3,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     }
    ]
@@ -2306,10 +2306,10 @@
      "seller": "",
      "title": "Bambu Lab H2C AMS Combo 3D Printer",
      "url": "https://store.metatechtr.com/bambu-lab-h2c-ams-combo-3d-printer",
-     "price_try": 116654.78,
+     "price_try": 116950.85,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -2321,7 +2321,7 @@
      "price_try": 115773.03,
      "status": "out_of_stock",
      "note": "Store page mentions pre-order, but it cannot be ordered now.",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -2330,10 +2330,10 @@
      "seller": "",
      "title": "Bambu Lab H2C Combo 3D Yazıcı",
      "url": "https://3dcim.com/bambu-lab-h2c-combo-3d-yazici-2412",
-     "price_try": 117333.4,
+     "price_try": 117429.08,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -2345,7 +2345,7 @@
      "price_try": 118740.95,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -2357,7 +2357,7 @@
      "price_try": 121144.5,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -2369,7 +2369,7 @@
      "price_try": 129780.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -2378,10 +2378,10 @@
      "seller": "",
      "title": "Bambu Lab H2C Combo 3D Yazıcı",
      "url": "https://www.3dteknomarket.com/products/bambu-lab-h2c-combo-3d-yazici",
-     "price_try": 131615.73,
+     "price_try": 131949.83,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -2393,7 +2393,7 @@
      "price_try": 132288.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -2405,7 +2405,7 @@
      "price_try": 132550.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -2417,7 +2417,7 @@
      "price_try": 132634.24,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -2438,10 +2438,10 @@
      "seller": "",
      "title": "Bambu Lab H2C Combo 3D Yazıcı",
      "url": "https://www.robotistan.com/bambulab-h2c-combo-3d-yazici",
-     "price_try": 141682.44,
+     "price_try": 141797.89,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     }
    ]
@@ -2458,10 +2458,10 @@
      "seller": "",
      "title": "Bambu Lab H2C Laser Full Combo 10W 3D Printer",
      "url": "https://store.metatechtr.com/bambu-lab-h2c-laser-full-combo-10w-3d-printer",
-     "price_try": 156616.52,
+     "price_try": 157014.02,
      "status": "pre_order",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -2473,7 +2473,7 @@
      "price_try": 169950.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -2485,7 +2485,7 @@
      "price_try": 177253.89,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -2494,10 +2494,10 @@
      "seller": "",
      "title": "Bambu Lab H2C Laser 10W Full Combo 3D Yazıcı",
      "url": "https://3dcim.com/bambu-lab-h2c-laser-10w-full-combo-3d-yazici",
-     "price_try": 146914.96,
+     "price_try": 147034.76,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -2506,10 +2506,10 @@
      "seller": "",
      "title": "Bambu Lab H2C Laser 10W Full Combo 3D Yazıcı",
      "url": "https://www.3dteknomarket.com/products/bambu-lab-h2c-laser-10w-full-combo-3d-yazici",
-     "price_try": 156050.16,
+     "price_try": 156446.29,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -2521,7 +2521,7 @@
      "price_try": 163759.26,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -2533,7 +2533,7 @@
      "price_try": 176153.99,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     }
    ]
@@ -2545,15 +2545,27 @@
    "name": "Bambu Lab H2C Laser Full Combo 40W",
    "offers": [
     {
+     "store": "MetatechTR (Bambu Lab distributor)",
+     "store_id": "metatech",
+     "seller": "",
+     "title": "Bambu Lab H2C Laser Full Combo 40W 3D Printer",
+     "url": "https://store.metatechtr.com/bambu-lab-h2c-laser-full-combo-40w-3d-printer",
+     "price_try": 181648.67,
+     "status": "pre_order",
+     "note": "",
+     "checked_at": "2026-12-25T19:17:00+00:00",
+     "stale": false
+    },
+    {
      "store": "3DCim",
      "store_id": "3dcim",
      "seller": "",
      "title": "Bambu Lab H2C Laser 40W Full Combo 3D Yazıcı",
      "url": "https://3dcim.com/bambu-lab-h2c-laser-40w-full-combo-3d-yazici",
-     "price_try": 171041.79,
+     "price_try": 171181.26,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -2562,22 +2574,10 @@
      "seller": "",
      "title": "Bambu Lab H2C Laser 40W Full Combo 3D Yazıcı",
      "url": "https://www.3dteknomarket.com/products/bambu-lab-h2c-laser-40w-full-combo-3d-yazici",
-     "price_try": 180550.63,
+     "price_try": 181008.95,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
-     "stale": false
-    },
-    {
-     "store": "MetatechTR (Bambu Lab distributor)",
-     "store_id": "metatech",
-     "seller": "",
-     "title": "Bambu Lab H2C Laser Full Combo 40W 3D Printer",
-     "url": "https://store.metatechtr.com/bambu-lab-h2c-laser-full-combo-40w-3d-printer",
-     "price_try": 181188.8,
-     "status": "out_of_stock",
-     "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -2589,7 +2589,7 @@
      "price_try": 191580.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -2601,7 +2601,7 @@
      "price_try": 195148.17,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -2613,7 +2613,7 @@
      "price_try": 203659.49,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -2625,7 +2625,7 @@
      "price_try": 205063.53,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     }
    ]
@@ -2645,7 +2645,7 @@
      "price_try": 69534.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -2657,7 +2657,7 @@
      "price_try": 78541.97,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -2669,8 +2669,8 @@
      "price_try": 61473.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T10:46:56+00:00",
-     "stale": true
+     "checked_at": "2026-12-25T19:17:00+00:00",
+     "stale": false
     },
     {
      "store": "Makerpazar",
@@ -2681,7 +2681,7 @@
      "price_try": 70744.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -2690,10 +2690,10 @@
      "seller": "",
      "title": "Creality K2 Plus 3D Yazıcı",
      "url": "https://www.robotistan.com/creality-k2-plus-3d-yazici",
-     "price_try": 76966.74,
+     "price_try": 77029.46,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -2705,7 +2705,7 @@
      "price_try": 77439.75,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -2717,7 +2717,7 @@
      "price_try": 78486.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -2726,10 +2726,10 @@
      "seller": "",
      "title": "Creality K2 Plus 3D Yazıcı",
      "url": "https://3dcim.com/creality-k2-plus-1263",
-     "price_try": 79836.16,
+     "price_try": 79901.26,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     }
    ]
@@ -2749,7 +2749,7 @@
      "price_try": 74799.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -2761,19 +2761,7 @@
      "price_try": 77260.5,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
-     "stale": false
-    },
-    {
-     "store": "Porima 3D",
-     "store_id": "porima",
-     "seller": "",
-     "title": "Creality K2 Plus Combo 3D Yazıcı",
-     "url": "https://porima3d.com/products/creality-k2-plus-combo-3d-yazici",
-     "price_try": 77974.35,
-     "status": "in_stock",
-     "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -2785,19 +2773,7 @@
      "price_try": 86520.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
-     "stale": false
-    },
-    {
-     "store": "FilamentMarketim",
-     "store_id": "filamentmarketim",
-     "seller": "",
-     "title": "Creality K2 Plus Combo 3D Yazıcı",
-     "url": "https://www.filamentmarketim.com/creality-k2-plus-combo-3d-yazici",
-     "price_try": 89778.48,
-     "status": "in_stock",
-     "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -2809,8 +2785,8 @@
      "price_try": 71200.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T10:46:56+00:00",
-     "stale": true
+     "checked_at": "2026-12-25T19:17:00+00:00",
+     "stale": false
     },
     {
      "store": "Robotistan",
@@ -2818,10 +2794,22 @@
      "seller": "",
      "title": "Creality K2 Plus Combo 3D Yazıcı",
      "url": "https://www.robotistan.com/creality-k2-plus-combo-3d-yazici",
-     "price_try": 76048.29,
+     "price_try": 76110.26,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
+     "stale": false
+    },
+    {
+     "store": "Porima 3D",
+     "store_id": "porima",
+     "seller": "",
+     "title": "Creality K2 Plus Combo 3D Yazıcı",
+     "url": "https://porima3d.com/products/creality-k2-plus-combo-3d-yazici",
+     "price_try": 78037.9,
+     "status": "out_of_stock",
+     "note": "",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -2833,7 +2821,7 @@
      "price_try": 81120.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -2842,10 +2830,22 @@
      "seller": "",
      "title": "Creality K2 Plus Combo 3D Yazıcı",
      "url": "https://3dcim.com/creality-k2-plus-combo-1262",
-     "price_try": 89560.72,
+     "price_try": 89633.75,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
+     "stale": false
+    },
+    {
+     "store": "FilamentMarketim",
+     "store_id": "filamentmarketim",
+     "seller": "",
+     "title": "Creality K2 Plus Combo 3D Yazıcı",
+     "url": "https://www.filamentmarketim.com/creality-k2-plus-combo-3d-yazici",
+     "price_try": 89778.48,
+     "status": "out_of_stock",
+     "note": "",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     }
    ]
@@ -2865,7 +2865,7 @@
      "price_try": 49882.44,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -2877,7 +2877,7 @@
      "price_try": 47178.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -2889,7 +2889,7 @@
      "price_try": 50992.5,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -2901,7 +2901,7 @@
      "price_try": 51110.24,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -2910,10 +2910,10 @@
      "seller": "",
      "title": "Creality Ender 5 Max",
      "url": "https://www.robotistan.com/creality-ender-5-max",
-     "price_try": 51757.0,
+     "price_try": 51799.18,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -2922,10 +2922,10 @@
      "seller": "",
      "title": "Creality Ender-5 Max 3D Yazıcı",
      "url": "https://3dcim.com/creality-ender-5-max-3d-yazici",
-     "price_try": 52031.13,
+     "price_try": 52073.56,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     }
    ]
@@ -2945,7 +2945,7 @@
      "price_try": 23542.5,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -2966,10 +2966,10 @@
      "seller": "",
      "title": "ELEGOO Centauri Carbon 2 Combo 3D Yazıcı",
      "url": "https://www.3dteknomarket.com/products/elegoo-centauri-carbon-2-combo-3d-yazici",
-     "price_try": 24723.46,
+     "price_try": 24743.62,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -2981,7 +2981,7 @@
      "price_try": 29318.66,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -2990,10 +2990,10 @@
      "seller": "",
      "title": "ELEGOO Centauri Carbon 2 Combo 3D Yazıcı",
      "url": "https://www.robotistan.com/elegoo-centauri-carbon-2-combo-3d-yazici",
-     "price_try": 30113.16,
+     "price_try": 30137.7,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -3005,7 +3005,7 @@
      "price_try": 21050.66,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -3017,7 +3017,7 @@
      "price_try": 23793.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -3029,7 +3029,7 @@
      "price_try": 24780.72,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -3041,7 +3041,7 @@
      "price_try": 27499.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -3050,10 +3050,10 @@
      "seller": "",
      "title": "ELEGOO Centauri Carbon 2 Combo 3D Yazıcı",
      "url": "https://3dcim.com/elegoo-centauri-carbon-2-combo-3d-yazici-2715",
-     "price_try": 28708.88,
+     "price_try": 28732.29,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     }
    ]
@@ -3073,7 +3073,7 @@
      "price_try": 26789.05,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     }
    ]
@@ -3090,10 +3090,10 @@
      "seller": "",
      "title": "ELEGOO Saturn 4 Ultra 16K Reçine 3D Yazıcı",
      "url": "https://3dcim.com/elegoo-saturn-4-ultra-16k-3d-yazici",
-     "price_try": 28448.04,
+     "price_try": 28471.24,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -3114,10 +3114,10 @@
      "seller": "",
      "title": "ELEGOO Saturn 4 Ultra 16K 3D Yazıcı",
      "url": "https://www.3dteknomarket.com/products/elegoo-saturn-4-ultra-16k-3d-yazici",
-     "price_try": 29603.25,
+     "price_try": 29627.39,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -3129,7 +3129,7 @@
      "price_try": 29664.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -3141,7 +3141,7 @@
      "price_try": 30436.41,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -3153,7 +3153,7 @@
      "price_try": 24527.56,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -3165,7 +3165,7 @@
      "price_try": 27440.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -3177,7 +3177,7 @@
      "price_try": 27878.31,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -3189,7 +3189,7 @@
      "price_try": 27916.5,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -3201,7 +3201,7 @@
      "price_try": 28080.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -3210,10 +3210,10 @@
      "seller": "",
      "title": "Elegoo Saturn 4 Ultra 16K 3D Yazıcı",
      "url": "https://www.robotistan.com/elegoo-saturn-4-ultra-16k-3d-yazici",
-     "price_try": 28544.77,
+     "price_try": 28568.03,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     }
    ]
@@ -3242,10 +3242,10 @@
      "seller": "",
      "title": "ELEGOO Saturn 4 Ultra 16K & Mercury Bundle",
      "url": "https://www.3dteknomarket.com/products/elegoo-saturn-4-ultra-16k-mercury-bundle",
-     "price_try": 37085.18,
+     "price_try": 37115.42,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -3257,7 +3257,7 @@
      "price_try": 37500.0,
      "status": "in_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -3269,7 +3269,7 @@
      "price_try": 35848.5,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -3281,7 +3281,7 @@
      "price_try": 36153.0,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -3293,7 +3293,7 @@
      "price_try": 37171.08,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     },
     {
@@ -3302,10 +3302,10 @@
      "seller": "",
      "title": "ELEGOO Saturn 4 Ultra 16K Bundle",
      "url": "https://3dcim.com/elegoo-saturn-4-ultra-16k-bundle-2310",
-     "price_try": 45502.9,
+     "price_try": 45540.01,
      "status": "out_of_stock",
      "note": "",
-     "checked_at": "2026-12-25T12:53:22+00:00",
+     "checked_at": "2026-12-25T19:17:00+00:00",
      "stale": false
     }
    ]
@@ -3333,10 +3333,6 @@
  ],
  "stores": {
   "covered": [
-   {
-    "name": "3D Printer Dünyası",
-    "offers": 0
-   },
    {
     "name": "3D Tekno Market",
     "offers": 22
@@ -3431,6 +3427,10 @@
    }
   ],
   "not_covered": [
+   {
+    "name": "3D Printer Dünyası",
+    "reason": "refuses automated reading (product list (sitemap) could not be read)"
+   },
    {
     "name": "3D Yazıcı Türkiye",
     "reason": "prices only load inside a full browser"
